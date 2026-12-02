@@ -1,0 +1,508 @@
+{
+ "config": {
+  "nota": "Prueba 2 (2 dic 2026, extracción corregida): partidos ya jugados con inactivos conocidos (NYG @ IND y NO @ CIN, 29 nov) + KC @ LA (3 dic) como línea base antes de que salga su lista. Cambiar este archivo en la rama inspector/inactivos-dia-partido dispara la Action.",
+  "fechas": [
+   "20261129",
+   "20261203"
+  ],
+  "equipos": [
+   "NYG",
+   "IND",
+   "NO",
+   "CIN",
+   "KC",
+   "LA"
+  ],
+  "inactivos_conocidos": {
+   "NYG": [
+    "Theo Johnson"
+   ],
+   "CIN": [
+    "Tee Higgins"
+   ],
+   "NO": [
+    "CJ Donaldson"
+   ]
+  },
+  "hasta_utc": null,
+  "cada_min": 10
+ },
+ "partidos": [
+  {
+   "evento": "401873087",
+   "kickoff_utc": "2026-11-29T18:00Z",
+   "semana": 12,
+   "temporada": 2026,
+   "local": {
+    "espn": "CIN",
+    "gl": "CIN",
+    "id": "4"
+   },
+   "visita": {
+    "espn": "NO",
+    "gl": "NO",
+    "id": "18"
+   },
+   "estado": "STATUS_FINAL"
+  },
+  {
+   "evento": "401873088",
+   "kickoff_utc": "2026-11-29T18:00Z",
+   "semana": 12,
+   "temporada": 2026,
+   "local": {
+    "espn": "IND",
+    "gl": "IND",
+    "id": "11"
+   },
+   "visita": {
+    "espn": "NYG",
+    "gl": "NYG",
+    "id": "19"
+   },
+   "estado": "STATUS_FINAL"
+  },
+  {
+   "evento": "401873096",
+   "kickoff_utc": "2026-12-04T01:15Z",
+   "semana": 13,
+   "temporada": 2026,
+   "local": {
+    "espn": "LAR",
+    "gl": "LA",
+    "id": "14"
+   },
+   "visita": {
+    "espn": "KC",
+    "gl": "KC",
+    "id": "12"
+   },
+   "estado": "STATUS_SCHEDULED"
+  }
+ ],
+ "errores": [],
+ "primera_vez_con_lista": {
+  "NO @ CIN · ESPN API core roster (sports.core.api)": "2026-12-02T01:19:30+00:00",
+  "NO @ CIN · Sitio oficial de cada equipo (/news/)": "2026-12-02T01:19:31+00:00",
+  "NO @ CIN · nflverse roster semanal (status INA)": "2026-12-02T01:19:31+00:00",
+  "NYG @ IND · ESPN API core roster (sports.core.api)": "2026-12-02T01:19:32+00:00",
+  "NYG @ IND · Sitio oficial de cada equipo (/news/)": "2026-12-02T01:19:33+00:00",
+  "NYG @ IND · nflverse roster semanal (status INA)": "2026-12-02T01:19:33+00:00"
+ },
+ "rondas": [
+  [
+   {
+    "partido": "NO @ CIN",
+    "fuente": "ESPN API resumen (site.api)",
+    "hora_utc": "2026-12-02T01:19:29+00:00",
+    "ok": true,
+    "detalle": "HTTP 200; claves: againstTheSpread, article, boxscore, broadcasts, drives, format, gameInfo, header, injuries, leaders, meta, news, odds, pickcenter, scoringPlays, standings, videos, wallclockAvailable, winprobability; rutas con 'inactive': 0",
+    "inactivos": {},
+    "ejemplo": {
+     "rutas_inactive": [],
+     "reporte_lesiones": {
+      "CIN": [
+       "Dalton Risner [Questionable]",
+       "Joe Burrow [Questionable]",
+       "Tee Higgins [Questionable]",
+       "Jalen Davis [Injured Reserve]",
+       "Oren Burks [Injured Reserve]"
+      ],
+      "NO": [
+       "Tyler Shough [Out]",
+       "Asim Richards [Questionable]",
+       "Juwan Johnson [Questionable]",
+       "Taliese Fuaga [Questionable]",
+       "Quincy Riley [Questionable]"
+      ]
+     }
+    },
+    "validacion": {
+     "Tee Higgins": false,
+     "CJ Donaldson": false
+    }
+   },
+   {
+    "partido": "NO @ CIN",
+    "fuente": "ESPN API core roster (sports.core.api)",
+    "hora_utc": "2026-12-02T01:19:30+00:00",
+    "ok": true,
+    "detalle": "NO: HTTP 200, 59 entradas, didNotPlay=True: 6 | CIN: HTTP 200, 54 entradas, didNotPlay=True: 5",
+    "inactivos": {
+     "NO": [
+      "Juwan Johnson",
+      "Nathan Shepherd",
+      "Zach Wilson",
+      "Asim Richards",
+      "Taliese Fuaga",
+      "CJ Donaldson"
+     ],
+     "CIN": [
+      "Dalton Risner",
+      "Tee Higgins",
+      "Myles Hinton",
+      "Brian Parker II",
+      "Landon Robinson"
+     ]
+    },
+    "ejemplo": {
+     "NO": "{\"playerId\": 3929645, \"period\": 0, \"active\": false, \"starter\": false, \"forPlayerId\": 0, \"jersey\": \"83\", \"valid\": false, \"athlete\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3929645?lang=en&region=us\"}, \"position\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/7?lang=en&region=us\"}, \"didNotPlay\": true, \"displa …",
+     "CIN": "{\"playerId\": 3125082, \"period\": 0, \"active\": false, \"starter\": false, \"forPlayerId\": 0, \"jersey\": \"66\", \"valid\": false, \"athlete\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3125082?lang=en&region=us\"}, \"position\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/73?lang=en&region=us\"}, \"didNotPlay\": true, \"displ …"
+    },
+    "validacion": {
+     "Tee Higgins": true,
+     "CJ Donaldson": true
+    }
+   },
+   {
+    "partido": "NO @ CIN",
+    "fuente": "ESPN página del partido (cdn.espn.com xhr)",
+    "hora_utc": "2026-12-02T01:19:30+00:00",
+    "ok": false,
+    "detalle": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "inactivos": {},
+    "ejemplo": "https://cdn.espn.com/core/nfl/game?xhr=1&gameId=401873087",
+    "validacion": {
+     "Tee Higgins": false,
+     "CJ Donaldson": false
+    }
+   },
+   {
+    "partido": "NO @ CIN",
+    "fuente": "NFL.com página del partido",
+    "hora_utc": "2026-12-02T01:19:30+00:00",
+    "ok": true,
+    "detalle": "https://www.nfl.com/games/saints-at-bengals-2026-reg-12: HTTP 200, 1206381 bytes, 'inactive' aparece 0 veces",
+    "inactivos": {},
+    "ejemplo": [],
+    "validacion": {
+     "Tee Higgins": false,
+     "CJ Donaldson": false
+    }
+   },
+   {
+    "partido": "NO @ CIN",
+    "fuente": "Sitio oficial de cada equipo (/news/)",
+    "hora_utc": "2026-12-02T01:19:31+00:00",
+    "ok": true,
+    "detalle": "NO: nota https://www.neworleanssaints.com/news/new-orleans-saints-inactives-for-cincinnati-bengals-game-2026-nfl-week-12 (HTTP 200, publicada Nov 29, 2026 at 10:33 AM) | CIN: nota https://www.bengals.com/news/bengals-saints-inactives-week-12-2026 (HTTP 200, publicada Nov 29, 2026 at 11:32 AM)",
+    "inactivos": {
+     "NO": [
+      "Inactives | Saints vs Bengals | 2026 NFL Week 12 Skip to main content Primary nav SCHEDULE NEWS VIDEO PHOTOS TEAM FAN ZONE CAESARS SUPERDOME COMMUNITY Saints Mobile App Saints Contests Saints Podcast Injury Report Depth Chart Watch Games: NFL+ TICKETS SHOP WATCH Search Open menu button Action related nav TICKETS SHOP WATCH ACCOUNT MANAGER Latest Headlines Features: John DeShazier Quotes and Notes Broadcast Info E-Mail Newsletter Mobile App Media Guide Media Central International Hub Advertising Saints News | New Orleans Saints | NewOrleansSaints.com Powered By New Orleans Saints inactives for Cincinnati Bengals game | 2026 NFL Week 12 Taliese Fuaga, Juwan Johnson out for Sunday's game vs. Bengals Nov 29, 2026 at 10:33 AM New Orleans Saints Copied! New Orleans Saints inactives for Sunday's game vs. Cincinnati Bengals: No. 11 Quarterback Zach Wilson (designated third QB) No. 43 Running back CJ Donaldson No. 72 Offensive lineman Asim Richards No. 75 Tackle Taliese Fuaga No. 83 Tight end Juwan Johnson No. 93 Defensive lineman Nathan Shepherd SAINTS MOBILE APP Download to get the latest news, stats, scores and much more! DOWNLOAD NOW Related Links New Orleans Saints announce roster moves Key Ingredients to Victory: Saints vs. Bengals | 2026 NFL Week 12 Exclusive: Kellen Moore previews Week 12 at Bengals Saints vs. Bengals preview, NFC South outlook, Isaac Toups' boudin balls | The Neutral Ground GET HYPE for Saints at Bengals | 2026 NFL Week 12 Saints-Bengals preview & 1-on-1 with DL Coach Brian Young | Saints All-Access Saints-Bears Week 11 Recap, Look Ahead to Week 12 at Bengals | Saints HQ Photos: Pregame | Saints at Bengals | 2026 NFL Week 12 Cincinnati Bengals inactives: No. 5 Wide receiver Tee Higgins No. 62 Guard Brian Parker II No. 66 Guard Dalton Risner No. 77 Offensive tackle Miles Hinton No. 96 Defensive tackle Landon Robinson Related Content news New Orleans Saints inactives for Chicago Bears game | 2026 NFL Week 11 LB Pete Werner, RB Audric Estimé out for Sunday's game vs. Bears news New Orleans Saints inactives for Carolina Panthers game | 2026 NFL Week 10 C Erik McCoy, T Taliese Fuaga out for Sunday's game vs. Panthers news New Orleans Saints inactives for Cleveland Browns game | 2026 NFL Week 9 Jaylan Ford, CJ Donaldson out for Sunday's game vs. Browns news New Orleans Saints inactives for Pittsburgh Steelers game | 2026 NFL Week 7 Cesar Ruiz, Nathan Shepherd out for Sunday's game vs. Steelers news New Orleans Saints inactives for New York Giants game | 2026 NFL Week 6 LB Kaden Elliss, DL Nathan Shepherd out for Sunday's game vs. Giants news New Orleans Saints inactives for Minnesota Vikings game | 2026 NFL Week 5 DL Nathan Shepherd, Vernon Broughton out for Sunday's game vs. Vikings news New Orleans Saints inactives for Atlanta Falcons game | 2026 NFL Week 4 Kaden Elliss, Noah Fant out for Monday Night Football vs. Falcons news New Orleans Saints inactives for Las Vegas Raiders game | 2026 NFL Week 3 Martin Emerson Jr., Barion Brown out for Sunday's game vs. Raiders news New Orleans Saints inactives for Baltimore Ravens game | 2026 NFL Week 2 Christen Miller, Kendre Miller out for Sunday's game vs. Ravens news New Orleans Saints inactives for Detroit Lions game | 2026 NFL Week 1 Alvin Kamara, Cam Jordan out for Sunday's opener vs. Lions news New Orleans Saints inactives for Atlanta Falcons game | 2025 NFL Week 18 Alvin Kamara, Bryan Bresee, Chris Olave out for Sunday's game vs. Falcons GET IN THE HUDDLE Receive the latest Saints news, injury updates, alerts and offers straight to your inbox! SIGN UP NOW TEAM SHOP Browse official Saints gear to show your team spirit season! Advertising Club Links Club Links TEAM Roster Coaches Depth Chart Injury Report Standings Stats Transactions GAMEDAY Stadium Info Concessions Parking and Directions A to Z Fan Guide NFL Bag Policy Code of Conduct Caesars Superdome TICKETS & SCHEDULE Account Manager Season Tickets Luxury Suites Paris Packages Single Game Tickets NFL Ticket Exchange Guests with Disabilities Info Season Schedule ABOUT THE SAINTS Career opportunities Corporate Partners Staff SAINTS NEWS News Draft Training Camp Photos Videos Audio E-Mail Newsletter Mobile App Pro Shop Men's Gear Women's Gear Kids Gear Jerseys Hats Customize Your Gear NFL Clubs NFL Clubs AFC North AFC East AFC South AFC West NFC North NFC East NFC South NFC West More NFL Sites More NFL Sites NFL Football Operations NFL Shop NFL On Location Pro Football Hall of Fame Licensing USA Football NFL Extra Points NFL Ticket Exchange Download our Mobile App Download Apps © 2026 New Orleans Saints. All Rights Reserved Legal Privacy Policy Accessibility Terms of Use Site Map Ad Choices Your Privacy Choices Cookie Settings Preference Center Big left arrow icon Big right arrow icon Close icon Copy Url Three dots icon Down arrow icon Email icon Email icon Exit Fullscreen icon External link icon Facebook logo Football icon Facebook logo Instagram logo Snapchat logo YouTube logo TikTok logo Spotify logo LinkedIn logo Grid icon Key icon Left arrow icon Link icon Location icon Mail icon Menu icon Open icon Phone icon Play icon Radio icon Rewind icon Right arrow icon Search icon Select icon Selected icon TV icon Up arrow icon User icon Audio icon Add to calendar icon NFC icon AFC icon NFL icon Carousel Icon List View Website Instagram Twitter Facebook Snapchat Shop Icon Profile Overlay Avatar Add Airplay Arrow Left Arrow Right Arrow Up Arrow Down Audio Back 5s Back 10s Back 30s Calendar Chart Check Down Left Right Up Chromecast Off Chromecast On Close Closed Captions Bench Off Bench On Broad Off Broad On Vertical Off Vertical On Comment Dock Done Download Draft Fantasy Filter Forward 5s Forward 10s Forward 30s Full Screen Off Full Screen On Gamepass Games Insights Key Leave Live Combine Draft Fantasy Menu Games Menu Network Menu News Menu Playoffs Menu Pro Bowl Menu Shop Menu Standings Menu Stats Menu Super Bowl Menu Teams Menu Tickets Menu More Horizontal More Vertical My Location Network News Pause play Multiple Players Single Player Playlist Playoffs Pro Bowl Purge Refresh Remove Search Settings Share Android Share Copy URL Share Email Share Facebook Share Instagram Share iOS Share Snapchat Share Twitter Skip Next Skip Previous Standings Star Stats Swap Teams Tickets Video Visibility Off Visibility On Volume Hi Volume Low Volume Medium Volume Mute Warning Website Caret down Caret up At News Play Audio Gallery Promo Chevron right The browser you are using is no longer supported on this site. It is highly recommended that you use the latest versions of a supported browser in order to receive an optimal viewing experience. The following browsers are supported: Chrome, Edge (v80 and later), Firefox and Safari. Got it!"
+     ],
+     "CIN": [
+      "Bengals Saints Inactives Week 12 2026 Skip to main content Primary nav SCHEDULE TEAM NEWS VIDEO PHOTOS COMMUNITY STADIUM TV/RADIO UNIFORMS TRADITIONS HISTORY CHEERLEADERS FAN ZONE DRAFT PODCASTS APP APP TICKETS SHOP Search Open menu button Action related nav TICKETS SHOP WATCH News Home Roster News Media Room Quick Hits The Conversation Game Previews Game Recaps Gamedey Programs Bengals Quotes BREAKING NEWS Chiefs Bengals New Game Time Week 14 now kicks off at 1 PM LEARN MORE Advertising Bengals-Saints Inactives: Five Cincinnati Players Out for Week 12 Against New Orleans Nov 29, 2026 at 11:32 AM Bengals Communications Copied! A look at who's inactive for the Cincinnati Bengals and the New Orleans Saints in Week 12 of the 2026 season. Click here to view the full injury report | How to Watch | Depth Chart | Roster Cincinnati Bengals 5 WR Tee Higgins 62 G Brian Parker II 66 G Dalton Risner 77 OT Myles Hinton 96 DT Landon Robinson New Orleans Saints Join us in Week 12 as the Saints come to Paycor Stadium! FIND SEATS FIND PARKING New Orleans Saints No. 11 Quarterback Zach Wilson (designated third QB) No. 43 Running back CJ Donaldson No. 72 Offensive lineman Asim Richards No. 75 Tackle Taliese Fuaga No. 83 Tight end Juwan Johnson No. 93 Defensive lineman Nathan Shepherd Bengals Arrive at Paycor Stadium Ahead of Week 12 Against the Saints | ARRIVAL PHOTOS See the best outfits from the Bengals as they arrive at Paycor Stadium for the Week 12 game against the New Orleans Saints, presented by Cintas. 1 / 20 DT Dexter Lawrence II arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 2 / 20 QB Joe Burrow arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 3 / 20 WR Ja'Marr Chase arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 4 / 20 LB Demetrius Knight Jr. arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 5 / 20 OT Orlando Brown Jr. arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 6 / 20 DT B.J. Hill arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 7 / 20 RB Chase Brown arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 8 / 20 C Ted Karras arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 9 / 20 CB DJ Turner II arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 10 / 20 OT Amarius Mims arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 11 / 20 DE Boye Mafe arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 12 / 20 WR Dohnte Meyers arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 13 / 20 CB Dax Hill arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 14 / 20 RB Samaje Perine arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 15 / 20 S Jordan Battle arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. RYAN MEYER/Bengals 16 / 20 G Jalen Rivers arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 17 / 20 DT Kris Jenkins Jr. arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 18 / 20 LB Barrett Carter arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 19 / 20 DT T.J. Slaton Jr arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 20 / 20 CB Josh Newton arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals Advertising This Ad will close in 3 Check out the Bengals 2026 Schedule . Related Content news An Inside Look At The Bengals' Game Of Inches: How Short Yardage Is \"A Choice' An inside look at the Bengals' game of inches. news Chiefs vs. Bengals Week 14: New Game Time Announced The Bengals' Week 14 matchup against the Kansas City Chiefs will now kickoff at 1 p.m. on FOX. news Scouting Report Week 13: Bengals Head North to Battle Browns The Bengals, holding a one-game advantage on the AFC North lead, head to Cleveland for a divisional matchup with the Browns. news Bengals Release Uniform Combination for Week 13 Against Browns Learn what the Bengals are wearing against the Browns in Week 13. Advertising Club Links Club Links TEAM Team Home Players Coaches Stats Injury Report Depth Chart Transactions Training Camp Contact Us Careers News Latest News Media E-Mail Newsletter Community Roster Moves Quick Hits The Conversation Video Latest Video From The Jungle Game Highlights News Conferences Mic'd Up Bengals Weekly Bengals Breakdown Features Greatest Hits NFL Network Photos Latest Photos Gameday Practice Throwback Players Community Cheerleaders Schedule Schedule TV & Radio Free To Play Games NFL Ticket Exchange Standings Promotions NFL+ STADIUM Stadium Info Gameday Tailgating Pregame at the Banks Pro Shop Clear Bag Policy Stadium Map Directions and Parking Private Events TICKETS Season Tickets Single Game Tickets Playoff Tickets Luxury Suites Group Tickets (10+) Mobile Ticket Guide COMMUNITY News Programs Player Foundations Requests Youth Football NFL Clubs NFL Clubs AFC North AFC East AFC South AFC West NFC North NFC East NFC South NFC West More NFL Sites More NFL Sites NFL Football Operations NFL Shop NFL On Location Pro Football Hall of Fame Licensing USA Football NFL Extra Points NFL Ticket Exchange NFL Experience Times Square Download apps Download Apps © 2026 The Cincinnati Bengals. All rights reserved Legal Privacy Policy Accessibility Contact us Terms Of Use Site Map Ad Choices Your Privacy Choices Cookie Settings Preference Center Big left arrow icon Big right arrow icon Close icon Copy Url Three dots icon Down arrow icon Email icon Email icon Exit Fullscreen icon External link icon Facebook logo Football icon Facebook logo Instagram logo Snapchat logo YouTube logo TikTok logo Spotify logo LinkedIn logo Grid icon Key icon Left arrow icon Link icon Location icon Mail icon Menu icon Open icon Phone icon Play icon Radio icon Rewind icon Right arrow icon Search icon Select icon Selected icon TV icon Up arrow icon User icon Audio icon Add to calendar icon NFC icon AFC icon NFL icon Carousel Icon List View Website Instagram Twitter Facebook Snapchat Shop Icon Profile Overlay Avatar Add Airplay Arrow Left Arrow Right Arrow Up Arrow Down Audio Back 5s Back 10s Back 30s Calendar Chart Check Down Left Right Up Chromecast Off Chromecast On Close Closed Captions Bench Off Bench On Broad Off Broad On Vertical Off Vertical On Comment Dock Done Download Draft Fantasy Filter Forward 5s Forward 10s Forward 30s Full Screen Off Full Screen On Gamepass Games Insights Key Leave Live Combine Draft Fantasy Menu Games Menu Network Menu News Menu Playoffs Menu Pro Bowl Menu Shop Menu Standings Menu Stats Menu Super Bowl Menu Teams Menu Tickets Menu More Horizontal More Vertical My Location Network News Pause play Multiple Players Single Player Playlist Playoffs Pro Bowl Purge Refresh Remove Search Settings Share Android Share Copy URL Share Email Share Facebook Share Instagram Share iOS Share Snapchat Share Twitter Skip Next Skip Previous Standings Star Stats Swap Teams Tickets Video Visibility Off Visibility On Volume Hi Volume Low Volume Medium Volume Mute Warning Website Caret down Caret up At News Play Audio Gallery Promo Chevron right The browser you are using is no longer supported on this site. It is highly recommended that you use the latest versions of a supported browser in order to receive an optimal viewing experience. The following browsers are supported: Chrome, Edge (v80 and later), Firefox and Safari. Got it!"
+     ]
+    },
+    "ejemplo": {
+     "NO": {
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-for-cincinnati-bengals-game-2026-nfl-week-12",
+      "publicada (hora del Este)": "Nov 29, 2026 at 10:33 AM",
+      "texto": " New Orleans Saints Copied! New Orleans Saints inactives for Sunday's game vs. Cincinnati Bengals: No. 11 Quarterback Zach Wilson (designated third QB) No. 43 Running back CJ Donaldson No. 72 Offensive lineman Asim Richards No. 75 Tackle Taliese Fuaga No. 83 Tight end Juwan Johnson No. 93 Defensive lineman Nathan Shepherd SAINTS MOBILE APP Download to get the latest news, stats, scores and much more! DOWNLOAD NOW Related Links New Orleans Saints announce roster moves Key Ingredients to Victory: Saints vs. Bengals | 2026 NFL Week 12 Exclusive: Kellen Moore previews Week 12 at Bengals Saints vs. Bengals preview, NFC South outlook, Isaac Toups' boudin balls | The Neutral Ground GET HYPE for Saints at Bengals | 2026 NFL Week 12 Saints-Bengals preview & 1-on-1 with DL Coach Brian Young | Saints All-Access Saints-Bears Week 11 Recap, Look Ahead to Week 12 at Bengals | Saints HQ Photos: Pregame | Saints at Bengals | 2026 NFL Week 12 Cincinnati Bengals inactives: No. 5 Wide receiver Tee Higgins No. 62 Guard Brian Parker II No. 66 Guard Dalton Risner No. 77 Offensive tackle Miles Hinton No. 96 Defensive tackle Landon Robinson Related Content news New Orleans Saints inactives for Chicago Bears game | 2026 NFL Week 11 LB Pete Werner, RB Audric Estimé out for Sunday's game vs. Bears news New Orleans Saints inactives for Carolina Panthers game | 2026 NFL Week 10 C Erik McCoy, T Taliese Fuaga out for Sunday's game vs. Panthers news New Orleans Saints inactives for Cleveland Browns game | 2"
+     },
+     "CIN": {
+      "url": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026",
+      "publicada (hora del Este)": "Nov 29, 2026 at 11:32 AM",
+      "texto": " Bengals Communications Copied! A look at who's inactive for the Cincinnati Bengals and the New Orleans Saints in Week 12 of the 2026 season. Click here to view the full injury report | How to Watch | Depth Chart | Roster Cincinnati Bengals 5 WR Tee Higgins 62 G Brian Parker II 66 G Dalton Risner 77 OT Myles Hinton 96 DT Landon Robinson New Orleans Saints Join us in Week 12 as the Saints come to Paycor Stadium! FIND SEATS FIND PARKING New Orleans Saints No. 11 Quarterback Zach Wilson (designated third QB) No. 43 Running back CJ Donaldson No. 72 Offensive lineman Asim Richards No. 75 Tackle Taliese Fuaga No. 83 Tight end Juwan Johnson No. 93 Defensive lineman Nathan Shepherd Bengals Arrive at Paycor Stadium Ahead of Week 12 Against the Saints | ARRIVAL PHOTOS See the best outfits from the Bengals as they arrive at Paycor Stadium for the Week 12 game against the New Orleans Saints, presented by Cintas. 1 / 20 DT Dexter Lawrence II arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 2 / 20 QB Joe Burrow arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Ryan Meyer/Bengals 3 / 20 WR Ja'Marr Chase arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Bengals 4 / 20 LB Demetrius Knight Jr. arrives at Paycor Stadium ahead of Week 12 against the New Orleans Saints, Sunday, November 29, 2026. Chad Powers/Be"
+     }
+    },
+    "validacion": {
+     "Tee Higgins": true,
+     "CJ Donaldson": true
+    }
+   },
+   {
+    "partido": "NO @ CIN",
+    "fuente": "nflverse roster semanal (status INA)",
+    "hora_utc": "2026-12-02T01:19:31+00:00",
+    "ok": true,
+    "detalle": "archivo actualizado 2026-12-01T07:02:49Z; última semana en el archivo: 12",
+    "inactivos": {
+     "NO": [
+      "Nathan Shepherd",
+      "Juwan Johnson",
+      "Zach Wilson",
+      "Asim Richards",
+      "Taliese Fuaga",
+      "CJ Donaldson"
+     ],
+     "CIN": [
+      "Dalton Risner",
+      "Tee Higgins",
+      "Myles Hinton",
+      "Brian Parker II",
+      "Landon Robinson"
+     ]
+    },
+    "ejemplo": [
+     "season",
+     "team",
+     "position",
+     "depth_chart_position",
+     "jersey_number",
+     "status",
+     "full_name",
+     "first_name",
+     "last_name",
+     "birth_date",
+     "height",
+     "weight"
+    ],
+    "validacion": {
+     "Tee Higgins": true,
+     "CJ Donaldson": true
+    }
+   },
+   {
+    "partido": "NYG @ IND",
+    "fuente": "ESPN API resumen (site.api)",
+    "hora_utc": "2026-12-02T01:19:31+00:00",
+    "ok": true,
+    "detalle": "HTTP 200; claves: againstTheSpread, article, boxscore, broadcasts, drives, format, gameInfo, header, injuries, leaders, meta, news, odds, pickcenter, scoringPlays, standings, videos, wallclockAvailable, winprobability; rutas con 'inactive': 0",
+    "inactivos": {},
+    "ejemplo": {
+     "rutas_inactive": [],
+     "reporte_lesiones": {
+      "IND": [
+       "Jerry Tillery [Out]",
+       "Jalen Travis [Out]",
+       "Charvarius Ward [Out]",
+       "Will Mallory [Out]",
+       "Seth McGowan [Out]"
+      ],
+      "NYG": [
+       "Dru Phillips [Questionable]",
+       "Elijah Campbell [Questionable]",
+       "Shelby Harris [Questionable]",
+       "Francis Mauigoa [Questionable]",
+       "Tyrone Tracy Jr. [Injured Reserve]"
+      ]
+     }
+    },
+    "validacion": {
+     "Theo Johnson": false
+    }
+   },
+   {
+    "partido": "NYG @ IND",
+    "fuente": "ESPN API core roster (sports.core.api)",
+    "hora_utc": "2026-12-02T01:19:32+00:00",
+    "ok": true,
+    "detalle": "NYG: HTTP 200, 58 entradas, didNotPlay=True: 7 | IND: HTTP 200, 55 entradas, didNotPlay=True: 6",
+    "inactivos": {
+     "NYG": [
+      "Shelby Harris",
+      "Elijah Campbell",
+      "Josh Sills",
+      "Jason Pinnock",
+      "Theo Johnson",
+      "Dru Phillips",
+      "J.C. Davis"
+     ],
+     "IND": [
+      "Jerry Tillery",
+      "Charvarius Ward",
+      "Shane Buechele",
+      "Will Mallory",
+      "Seth McGowan",
+      "Jalen Travis"
+     ]
+    },
+    "ejemplo": {
+     "NYG": "{\"playerId\": 16837, \"period\": 0, \"active\": false, \"starter\": false, \"forPlayerId\": 0, \"jersey\": \"93\", \"valid\": false, \"athlete\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/16837?lang=en&region=us\"}, \"position\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/37?lang=en&region=us\"}, \"didNotPlay\": true, \"displayNa …",
+     "IND": "{\"playerId\": 3863182, \"period\": 0, \"active\": false, \"starter\": false, \"forPlayerId\": 0, \"jersey\": \"94\", \"valid\": false, \"athlete\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3863182?lang=en&region=us\"}, \"position\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/32?lang=en&region=us\"}, \"didNotPlay\": true, \"displ …"
+    },
+    "validacion": {
+     "Theo Johnson": true
+    }
+   },
+   {
+    "partido": "NYG @ IND",
+    "fuente": "ESPN página del partido (cdn.espn.com xhr)",
+    "hora_utc": "2026-12-02T01:19:32+00:00",
+    "ok": false,
+    "detalle": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "inactivos": {},
+    "ejemplo": "https://cdn.espn.com/core/nfl/game?xhr=1&gameId=401873088",
+    "validacion": {
+     "Theo Johnson": false
+    }
+   },
+   {
+    "partido": "NYG @ IND",
+    "fuente": "NFL.com página del partido",
+    "hora_utc": "2026-12-02T01:19:32+00:00",
+    "ok": true,
+    "detalle": "https://www.nfl.com/games/giants-at-colts-2026-reg-12: HTTP 200, 1247509 bytes, 'inactive' aparece 0 veces",
+    "inactivos": {},
+    "ejemplo": [],
+    "validacion": {
+     "Theo Johnson": false
+    }
+   },
+   {
+    "partido": "NYG @ IND",
+    "fuente": "Sitio oficial de cada equipo (/news/)",
+    "hora_utc": "2026-12-02T01:19:33+00:00",
+    "ok": true,
+    "detalle": "NYG: nota https://www.giants.com/news/nfl-week-12-inactive-list-injury-report-indianpolis-colts-anthony-richardson-sr (HTTP 200, publicada Nov 29, 2026 at 11:30 AM) | IND: nota https://www.colts.com/news/colts-announce-six-inactive-players-for-week-12 (HTTP 200, publicada Nov 29, 2026 at 11:32 AM)",
+    "inactivos": {
+     "NYG": [
+      "Inactives: Who's in, who's out for Giants at Colts Skip to main content Primary nav NEWS VIDEO PHOTOS PODCASTS SCHEDULE TEAM COMMUNITY LOS GIGANTES DEUTSCHLAND MOBILE APP GIANTS TV APP G-MEN FANS BIG BLUE HISTORY WOMEN'S CLUB QUEST DIAGNOSTICS TRAINING CENTER DRAFT ROOM PARTNERS NEWSLETTER BAR NETWORK LEGENDS APPEARANCES TICKETS SHOP Search Open menu button Action related nav TICKETS SUITES SHOP WATCH MY GIANTS ACCOUNT News Home NFL Draft Free Agency Roster Moves Giants Now Fact or Fiction Cover 3 Transcripts Newsletter Advertising Giants News | New York Giants – Giants.com Presented by Inactives: Who's in, who's out for Giants at Colts Nov 29, 2026 at 11:30 AM Dan Salomone Director, Editorial Strategy Copied! The following players will be inactive for the Week 12 matchup between the New York Giants (6-3-1) and Indianapolis Colts (3-8) at Lucas Oil Stadium. GIANTS INACTIVES S Elijah Campbell OL J.C. Davis DL Shelby Harris TE Theo Johnson CB Dru Phillips S Jason Pinnock OL Josh Sills COLTS INACTIVES QB Shane Buchele (3rd QB) TE Will Mallory RB Seth McGowan DT Jerry Tillery OT Jalen Travis CB Charvarius Ward Defensive lineman Shelby Harris was ruled out on Friday's final injury report with an illness and did not make the trip to Indianapolis. The Giants added two more players to the injury report on Saturday. Safety Elijah Campbell (hamstring) was downgraded to out, and cornerback Dru Phillips, who was dealing with an illness but had no injury designation, was listed as questionable with a neck injury. The Giants also elevated safety Raheem Layne and defensive lineman Dean Lowry from the practice squad for Sunday's game. The Colts, meanwhile, activated cornerback Cam Taylor-Britt from injured reserve, waived cornerback Kenneth Harris, and elevated running back Davon Booth to the active roster from the practice squad. Indianapolis ruled out tight end Will Mallory (hamstring), running back Seth McGowan (hamstring), defensive tackle Jerry Tillery (calf), offensive tackle Jalen Travis (knee) and cornerback Charvarius Ward Sr. (knee). Defensive end Caden Curry (wrist) was placed on injured reserve earlier in the week and will miss the remainder of the season. Offensive tackle Bernhard Raimann, who missed Week 11 with a concussion, cleared concussion protocol. The Colts, who fell to 3-8 with a 26-3 loss to the Texans last Thursday night, waived former Giants quarterback Daniel Jones the following day and announced that Anthony Richardson Sr., a former fourth overall draft pick, will make his first start since 2024. ✈️ Travel Photos: Giants fly to Indianapolis View photos of the team traveling to Indianapolis ahead of their Week 12 matchup against the Colts. 1 / 49 2 / 49 WR Malik Nabers (1) Brennan Asplen/New York Football Giants 3 / 49 TE Isaiah Likely (9) Brennan Asplen/New York Football Giants 4 / 49 DL Dawuane Smoot (96) Brennan Asplen/New York Football Giants 5 / 49 WR Darnell Mooney (17), RB Cam Skattebo (44) Brennan Asplen/New York Football Giants 6 / 49 S Jevón Holland (8) Brennan Asplen/New York Football Giants 7 / 49 FB Patrick Ricard (45) Brennan Asplen/New York Football Giants 8 / 49 DL DJ Reader (98) Brennan Asplen/New York Football Giants 9 / 49 RB Devin Singletary (26) Brennan Asplen/New York Football Giants 10 / 49 QB JJ McCarthy (18) Brennan Asplen/New York Football Giants 11 / 49 OLB Kayvon Thibodeaux (5) Brennan Asplen/New York Football Giants 12 / 49 OLB Kayvon Thibodeaux (5) Brennan Asplen/New York Football Giants 13 / 49 TE Isaiah Likely (9) Brennan Asplen/New York Football Giants 14 / 49 WR Xavier Gipson (80) Brennan Asplen/New York Football Giants 15 / 49 G Aaron Stinnie (64), DL C.J. Okoye (99) Brennan Asplen/New York Football Giants 16 / 49 WR Jalin Hyatt (81) Brennan Asplen/New York Football Giants 17 / 49 WR Xavier Gipson (80) Brennan Asplen/New York Football Giants 18 / 49 QB JJ McCarthy (18) Brennan Asplen/New York Football Giants 19 / 49 OLB Kayvon Thibodeaux (5) Brennan Asplen/New York Football Giants 20 / 49 QB Jameis Winston (19) Brennan Asplen/New York Football Giants 21 / 49 TE Chris Manhertz (85) Brennan Asplen/New York Football Giants 22 / 49 WR Malik Nabers (1) Brennan Asplen/New York Football Giants 23 / 49 P Jordan Stout (15) Brennan Asplen/New York Football Giants 24 / 49 OLB Kayvon Thibodeaux (5) Brennan Asplen/New York Football Giants 25 / 49 G Aaron Stinnie (64), DL C.J. Okoye (99) Brennan Asplen/New York Football Giants 26 / 49 CB Nic Jones (31) Brennan Asplen/New York Football Giants 27 / 49 RB Phil Mafah (36) Brennan Asplen/New York Football Giants 28 / 49 WR Darnell Mooney (17), RB Cam Skattebo (44) Brennan Asplen/New York Football Giants 29 / 49 LB Jack Kelly (51) Brennan Asplen/New York Football Giants 30 / 49 ILB Micah McFadden (41) Brennan Asplen/New York Football Giants 31 / 49 CB Colton Hood (12) Brennan Asplen/New York Football Giants 32 / 49 TE Theo Johnson (84) Brennan Asplen/New York Football Giants 33 / 49 ILB Micah McFadden (41) Brennan Asplen/New York Football Giants 34 / 49 OL Francis \"SiSi\" Mauigoa (65) Brennan Asplen/New York Football Giants 35 / 49 QB Jameis Winston (19) Brennan Asplen/New York Football Giants 36 / 49 QB JJ McCarthy (18) Brennan Asplen/New York Football Giants 37 / 49 WR Dalen Cambre (83) Brennan Asplen/New York Football Giants 38 / 49 C John Michael Schmitz Jr. (61) Brennan Asplen/New York Football Giants 39 / 49 QB Jameis Winston (19) Brennan Asplen/New York Football Giants 40 / 49 WR Malik Nabers (1) Brennan Asplen/New York Football Giants 41 / 49 TE Chris Manhertz (85) Brennan Asplen/New York Football Giants 42 / 49 DL DJ Reader (98) Brennan Asplen/New York Football Giants 43 / 49 QB JJ McCarthy (18) Brennan Asplen/New York Football Giants 44 / 49 WR Malik Nabers (1) Brennan Asplen/New York Football Giants 45 / 49 OLB Zaire Barnes (46) Brennan Asplen/New York Football Giants 46 / 49 ILB Micah McFadden (41) Brennan Asplen/New York Football Giants 47 / 49 WR Dalen Cambre (83) Brennan Asplen/New York Football Giants 48 / 49 WR Dalen Cambre (83) Brennan Asplen/New York Football Giants 49 / 49 LB Malik Harrison (54) Brennan Asplen/New York Football Giants Advertising This Ad will close in 3 My Cause My Cleats: Every cleat has a story The Giants are celebrating \"My Cause My Cleats\" during Weeks 12 and 13. Players and staff members will wear custom-designed cleats or sneakers to bring attention to various causes and non-profit organizations that they support. CLICK HERE Related Content news John Harbaugh becomes 13th head coach in 200-win club John Harbaugh, who has 187 victories in the regular season and 13 in the postseason, is now the 13th member of the 200-win club in NFL history. news Instant Analysis: Giants defeat Colts, 34-30 Highlights, notes and interviews from the Week 12 matchup between the Giants and Colts in Indianapolis. news 🏈 Game Balls: Key performances from Week 12 win Here are some notable performances from the Giants' 34-30 Week 12 victory over the Colts. news Harbs Weekly: Giants have a lot to be thankful for Coach John Harbaugh sits down with Giants.com for a weekly conversation about the latest at 1925 Giants Drive. news Highlights & updates from Giants vs. Colts News, notes & highlights from the Week 12 matchup between the New York Giants and Indianapolis Colts. news Week 12 Tracker: Latest news, notes & roster moves Follow the latest updates from the Quest Diagnostics Training Center as the New York Giants (6-3-1) prepare for their Week 12 road game against the Indianapolis Colts (3-8). Advertising Club Links Club Links NEW YORK GIANTS Terms and Conditions Privacy Policy Accessibility Email Newsletter Fan Zone NEWS News Home Cover 3 Fact or Fiction Newsletter Transcripts VIDEO Video Home Highlights Interviews Sights and Sounds Film Room Podcasts PHOTOS Photos Home Gameday Practice Photos History SCHEDULE Schedule Printable Schedule TEAM Roster Coaches Front Office Stats Standings Transactions History TICKETS My Giants Account Ticket Information Season Tickets Single Game Tickets Club Seats Suites Group Tickets Mobile Tickets AROUND THE WEB MetLife Stadium Giants in the Community Inspire Change Quest Diagnostics Training Center Giants Team Shop Fitness and Wellness Center NFL Clubs NFL Clubs AFC North AFC East AFC South AFC West NFC North NFC East NFC South NFC West More NFL Sites More NFL Sites NFL Football Operations NFL Shop NFL On Location Pro Football Hall of Fame Licensing USA Football NFL Extra Points NFL Ticket Exchange DOWNLOAD THE GIANTS MOBILE APP Download Apps © 2026 New York Giants. All Rights Reserved. Do not duplicate in any form without permission. Legal Terms and Conditions Accessibility Privacy Policy My Giants Account Site Map Ad Choices Your Privacy Choices Cookie Settings Preference Center Big left arrow icon Big right arrow icon Close icon Copy Url Three dots icon Down arrow icon Email icon Email icon Exit Fullscreen icon External link icon Facebook logo Football icon Facebook logo Instagram logo Snapchat logo YouTube logo TikTok logo Spotify logo LinkedIn logo Grid icon Key icon Left arrow icon Link icon Location icon Mail icon Menu icon Open icon Phone icon Play icon Radio icon Rewind icon Right arrow icon Search icon Select icon Selected icon TV icon Up arrow icon User icon Audio icon Add to calendar icon NFC icon AFC icon NFL icon Carousel Icon List View Website Instagram Twitter Facebook Snapchat Shop Icon Profile Overlay Avatar Add Airplay Arrow Left Arrow Right Arrow Up Arrow Down Audio Back 5s Back 10s Back 30s Calendar Chart Check Down Left Right Up Chromecast Off Chromecast On Close Closed Captions Bench Off Bench On Broad Off Broad On Vertical Off Vertical On Comment Dock Done Download Draft Fantasy Filter Forward 5s Forward 10s Forward 30s Full Screen Off Full Screen On Gamepass Games Insights Key Leave Live Combine Draft Fantasy Menu Games Menu Network Menu News Menu Playoffs Menu Pro Bowl Menu Shop Menu Standings Menu Stats Menu Super Bowl Menu Teams Menu Tickets Menu More Horizontal More Vertical My Location Network News Pause play Multiple Players Single Player Playlist Playoffs Pro Bowl Purge Refresh Remove Search Settings Share Android Share Copy URL Share Email Share Facebook Share Instagram Share iOS Share Snapchat Share Twitter Skip Next Skip Previous Standings Star Stats Swap Teams Tickets Video Visibility Off Visibility On Volume Hi Volume Low Volume Medium Volume Mute Warning Website Caret down Caret up At News Play Audio Gallery Promo Chevron right The browser you are using is no longer supported on this site. It is highly recommended that you use the latest versions of a supported browser in order to receive an optimal viewing experience. The following browsers are supported: Chrome, Edge (v80 and later), Firefox and Safari. Got it!"
+     ],
+     "IND": [
+      "Colts announce six inactive players for Week 12 Skip to main content Primary nav SCHEDULE GAMEDAY NEWS VIDEO AUDIO PHOTOS TEAM EVENTS FANS CLUBS CHEERLEADERS COMMUNITY BLUE THE MASCOT FAN FORUM GRIDIRON HALL FOOTBALL DEVELOPMENT KICKING THE STIGMA TICKETS SHOP Search Open menu button Action related nav TICKETS APP WATCH PRO SHOP News Home All News Game Preview Practice Notebook 5 Colts Things Who's In, Who's Out Roster Moves Unofficial Depth Chart Mobile App RSS Advertising Inactives Presented by Colts announce six inactive players for Week 12 Five of the six inactives were previously ruled out by Shane Steichen. Nov 29, 2026 at 11:32 AM Abby Halpin Contributing Writer Copied! The Colts on Sunday announced six inactive players for Week 12 at Lucas Oil Stadium against the New York Giants: Shane Buechele (3rd QB) CB Charvarius Ward Sr. (knee) RB Seth McGowan (hamstring) T Jalen Travis (knee) TE Will Mallory (hamstring) DT Jerry Tillery (calf) Buechele was signed off the Buffalo Bills' practice squad to the 53-man roster Tuesday. The other five players were already ruled out Friday by head coach Shane Steichen. Tight end Drew Ogletree (knee) was listed as questionable Friday, but now has no injury designation. Related Content news Colts announce 7 inactive players for Week 11 game vs. Houston Texans The Colts will be without both their starting tackles and starting outside cornerbacks for Thursday night's game against the Houston Texans. news Colts announce 6 inactive players for Week 10 Five players were previously ruled out by head coach Shane Steichen. news Colts announce 7 inactive players for Week 9 game against Dallas Cowboys Justin Walley (knee) and Akeem Davis-Gaither (knee) were previously ruled out. news Colts announce 7 inactive players for Week 8 game at Jacksonville Jaguars The Colts previously ruled out wide receiver Anthony Gould (concussion) and cornerback Justin Walley (knee). news Colts announce 7 inactive players for Week 7 game at Minnesota Vikings The Colts previously ruled out linebacker CJ Allen (ankle), cornerback Sauce Gardner (calf), wide receiver Anthony Gould (concussion) and tight end Tyler Warren (groin). news Colts announce 5 inactive players for Week 6 vs. Titans Linebacker Jaylon Carlies (ribs) and wide receiver Ashton Dulin (hamstring) were previously ruled out. news Colts announce 5 inactive players for Week 5 game at Pittsburgh Steelers The Colts previously ruled out linebacker Jaylon Carlies (ribs), wide receiver Ashton Dulin (hamstring), defensive end Arden Key (hamstring) and wide receiver Darius Slayton (knee). news Colts announce 6 inactive players for Week 4 game vs. Commanders The Colts previously ruled out wide receiver Keenan Allen (groin). news Colts announce inactives for Week 3 vs. Houston Texans news Colts announce 6 inactive players for Week 2 game vs. Kansas City Chiefs The Colts on Friday ruled out wide receiver Ashton Dulin with an ankle injury. news Colts announce inactives for Week 1 vs. Baltimore Ravens The Colts only ruled out one player due to injury ahead of the season opener. Want more Colts content from the official source? Add Colts.com to your list of source preferences on Google today! Advertising Club Links Club Links Team Roster Depth Chart Stats Standings Injury Report Team History News All News Roster Moves Practice Notebook Unofficial Depth Chart Subscribe For Colts News Video All Videos Game Highlights Press Conferences Mic'd Up Director's Cut Full Classic Colts Games Audio All Audio The Colts Show Inside Football With Rick Venturi Game Sound Roundtable Live Photos All Photos Game Action Travel Cheer About Us Contact Us Employment Advertise With Us Privacy Policy Terms of Use FANS Colts Pro Shop Lucas Oil Stadium Fan Code of Conduct Bag Policy Gameday Training Camp TICKET CENTER Account Manager Season Tickets Single Game Tickets Group Tickets Premium Seating NFL Ticket Exchange STAY INFORMED News Videos Photos Message Board Media Website More Know Before You Go Training Camp Cheerleaders Fans Community Events Gameday Pro Football Hall of Fame NFL Clubs NFL Clubs AFC North AFC East AFC South AFC West NFC North NFC East NFC South NFC West More NFL Sites More NFL Sites NFL Football Operations NFL Shop NFL On Location Pro Football Hall of Fame Licensing NFL Play Football USA Football NFL Extra Points NFL Ticket Exchange Download apps Download Apps COPYRIGHT © 2026 COLTS, INC. Legal Privacy Policy Accessibility Contact us Site Map Ad Choices Your Privacy Choices Cookie Settings Preference Center Big left arrow icon Big right arrow icon Close icon Copy Url Three dots icon Down arrow icon Email icon Email icon Exit Fullscreen icon External link icon Facebook logo Football icon Facebook logo Instagram logo Snapchat logo YouTube logo TikTok logo Spotify logo LinkedIn logo Grid icon Key icon Left arrow icon Link icon Location icon Mail icon Menu icon Open icon Phone icon Play icon Radio icon Rewind icon Right arrow icon Search icon Select icon Selected icon TV icon Up arrow icon User icon Audio icon Add to calendar icon NFC icon AFC icon NFL icon Carousel Icon List View Website Instagram Twitter Facebook Snapchat Shop Icon Profile Overlay Avatar Add Airplay Arrow Left Arrow Right Arrow Up Arrow Down Audio Back 5s Back 10s Back 30s Calendar Chart Check Down Left Right Up Chromecast Off Chromecast On Close Closed Captions Bench Off Bench On Broad Off Broad On Vertical Off Vertical On Comment Dock Done Download Draft Fantasy Filter Forward 5s Forward 10s Forward 30s Full Screen Off Full Screen On Gamepass Games Insights Key Leave Live Combine Draft Fantasy Menu Games Menu Network Menu News Menu Playoffs Menu Pro Bowl Menu Shop Menu Standings Menu Stats Menu Super Bowl Menu Teams Menu Tickets Menu More Horizontal More Vertical My Location Network News Pause play Multiple Players Single Player Playlist Playoffs Pro Bowl Purge Refresh Remove Search Settings Share Android Share Copy URL Share Email Share Facebook Share Instagram Share iOS Share Snapchat Share Twitter Skip Next Skip Previous Standings Star Stats Swap Teams Tickets Video Visibility Off Visibility On Volume Hi Volume Low Volume Medium Volume Mute Warning Website Caret down Caret up At News Play Audio Gallery Promo Chevron right The browser you are using is no longer supported on this site. It is highly recommended that you use the latest versions of a supported browser in order to receive an optimal viewing experience. The following browsers are supported: Chrome, Edge (v80 and later), Firefox and Safari. Got it!"
+     ]
+    },
+    "ejemplo": {
+     "NYG": {
+      "url": "https://www.giants.com/news/nfl-week-12-inactive-list-injury-report-indianpolis-colts-anthony-richardson-sr",
+      "publicada (hora del Este)": "Nov 29, 2026 at 11:30 AM",
+      "texto": " Dan Salomone Director, Editorial Strategy Copied! The following players will be inactive for the Week 12 matchup between the New York Giants (6-3-1) and Indianapolis Colts (3-8) at Lucas Oil Stadium. GIANTS INACTIVES S Elijah Campbell OL J.C. Davis DL Shelby Harris TE Theo Johnson CB Dru Phillips S Jason Pinnock OL Josh Sills COLTS INACTIVES QB Shane Buchele (3rd QB) TE Will Mallory RB Seth McGowan DT Jerry Tillery OT Jalen Travis CB Charvarius Ward Defensive lineman Shelby Harris was ruled out on Friday's final injury report with an illness and did not make the trip to Indianapolis. The Giants added two more players to the injury report on Saturday. Safety Elijah Campbell (hamstring) was downgraded to out, and cornerback Dru Phillips, who was dealing with an illness but had no injury designation, was listed as questionable with a neck injury. The Giants also elevated safety Raheem Layne and defensive lineman Dean Lowry from the practice squad for Sunday's game. The Colts, meanwhile, activated cornerback Cam Taylor-Britt from injured reserve, waived cornerback Kenneth Harris, and elevated running back Davon Booth to the active roster from the practice squad. Indianapolis ruled out tight end Will Mallory (hamstring), running back Seth McGowan (hamstring), defensive tackle Jerry Tillery (calf), offensive tackle Jalen Travis (knee) and cornerback Charvarius Ward Sr. (knee). Defensive end Caden Curry (wrist) was placed on injured reserve earlier in the week and will miss the rem"
+     },
+     "IND": {
+      "url": "https://www.colts.com/news/colts-announce-six-inactive-players-for-week-12",
+      "publicada (hora del Este)": "Nov 29, 2026 at 11:32 AM",
+      "texto": " Abby Halpin Contributing Writer Copied! The Colts on Sunday announced six inactive players for Week 12 at Lucas Oil Stadium against the New York Giants: Shane Buechele (3rd QB) CB Charvarius Ward Sr. (knee) RB Seth McGowan (hamstring) T Jalen Travis (knee) TE Will Mallory (hamstring) DT Jerry Tillery (calf) Buechele was signed off the Buffalo Bills' practice squad to the 53-man roster Tuesday. The other five players were already ruled out Friday by head coach Shane Steichen. Tight end Drew Ogletree (knee) was listed as questionable Friday, but now has no injury designation. Related Content news Colts announce 7 inactive players for Week 11 game vs. Houston Texans The Colts will be without both their starting tackles and starting outside cornerbacks for Thursday night's game against the Houston Texans. news Colts announce 6 inactive players for Week 10 Five players were previously ruled out by head coach Shane Steichen. news Colts announce 7 inactive players for Week 9 game against Dallas Cowboys Justin Walley (knee) and Akeem Davis-Gaither (knee) were previously ruled out. news Colts announce 7 inactive players for Week 8 game at Jacksonville Jaguars The Colts previously ruled out wide receiver Anthony Gould (concussion) and cornerback Justin Walley (knee). news Colts announce 7 inactive players for Week 7 game at Minnesota Vikings The Colts previously ruled out linebacker CJ Allen (ankle), cornerback Sauce Gardner (calf), wide receiver Anthony Gould (concussion) and tight e"
+     }
+    },
+    "validacion": {
+     "Theo Johnson": true
+    }
+   },
+   {
+    "partido": "NYG @ IND",
+    "fuente": "nflverse roster semanal (status INA)",
+    "hora_utc": "2026-12-02T01:19:33+00:00",
+    "ok": true,
+    "detalle": "archivo actualizado 2026-12-01T07:02:49Z; última semana en el archivo: 12",
+    "inactivos": {
+     "NYG": [
+      "Shelby Harris",
+      "Elijah Campbell",
+      "Jason Pinnock",
+      "Josh Sills",
+      "Andru Phillips",
+      "Theo Johnson",
+      "J.C. Davis"
+     ],
+     "IND": [
+      "Charvarius Ward",
+      "Jerry Tillery",
+      "Will Mallory",
+      "Jalen Travis",
+      "Seth McGowan"
+     ]
+    },
+    "ejemplo": [
+     "season",
+     "team",
+     "position",
+     "depth_chart_position",
+     "jersey_number",
+     "status",
+     "full_name",
+     "first_name",
+     "last_name",
+     "birth_date",
+     "height",
+     "weight"
+    ],
+    "validacion": {
+     "Theo Johnson": true
+    }
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN API resumen (site.api)",
+    "hora_utc": "2026-12-02T01:19:33+00:00",
+    "ok": true,
+    "detalle": "HTTP 200; claves: againstTheSpread, boxscore, broadcasts, format, gameInfo, header, injuries, lastFiveGames, leaders, meta, news, odds, pickcenter, predictor, standings, ticketsInfo, wallclockAvailable, winprobability; rutas con 'inactive': 0",
+    "inactivos": {},
+    "ejemplo": {
+     "rutas_inactive": [],
+     "reporte_lesiones": {
+      "LA": [
+       "Tyler Higbee [Questionable]",
+       "Kyren Williams [Questionable]",
+       "Kam Curl [Questionable]",
+       "Myles Garrett [Questionable]",
+       "Coleman Shelton [Out]"
+      ],
+      "KC": [
+       "Peter Woods [Questionable]",
+       "Jalen Royals [Questionable]",
+       "Omarr Norman-Lott [Questionable]",
+       "Jaylon Moore [Questionable]",
+       "Joshua Ezeudu [Questionable]"
+      ]
+     }
+    },
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN API core roster (sports.core.api)",
+    "hora_utc": "2026-12-02T01:19:33+00:00",
+    "ok": false,
+    "detalle": "KC: HTTP 404 | LA: HTTP 404",
+    "inactivos": {},
+    "ejemplo": {},
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN página del partido (cdn.espn.com xhr)",
+    "hora_utc": "2026-12-02T01:19:33+00:00",
+    "ok": false,
+    "detalle": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "inactivos": {},
+    "ejemplo": "https://cdn.espn.com/core/nfl/game?xhr=1&gameId=401873096",
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "NFL.com página del partido",
+    "hora_utc": "2026-12-02T01:19:33+00:00",
+    "ok": true,
+    "detalle": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13: HTTP 200, 1183569 bytes, 'inactive' aparece 0 veces",
+    "inactivos": {},
+    "ejemplo": [],
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "Sitio oficial de cada equipo (/news/)",
+    "hora_utc": "2026-12-02T01:19:33+00:00",
+    "ok": false,
+    "detalle": "KC: /news/ HTTP 200; ligas con 'inactive': 8, de la semana 13: 0 (la más reciente: /news/week-12-inactive-players-chiefs-vs-bills) | LA: /news/ HTTP 200; ligas con 'inactive': 0, de la semana 13: 0",
+    "inactivos": {},
+    "ejemplo": {},
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "nflverse roster semanal (status INA)",
+    "hora_utc": "2026-12-02T01:19:34+00:00",
+    "ok": true,
+    "detalle": "archivo actualizado 2026-12-01T07:02:49Z; última semana en el archivo: 12",
+    "inactivos": {},
+    "ejemplo": [
+     "season",
+     "team",
+     "position",
+     "depth_chart_position",
+     "jersey_number",
+     "status",
+     "full_name",
+     "first_name",
+     "last_name",
+     "birth_date",
+     "height",
+     "weight"
+    ],
+    "validacion": {}
+   }
+  ]
+ ]
+}
