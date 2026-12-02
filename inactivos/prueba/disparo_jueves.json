@@ -1,0 +1,8 @@
+{
+ "nota": "Prueba 3 (jueves 3 dic 2026): sondeo de KC @ LA cada 5 min, de 16:45 a 19:45 CDMX (kickoff 19:15; lista oficial ~17:45). Mide a qué hora aparece la lista en cada fuente. Para dispararla: copiar este contenido a disparo.json en la rama inspector/inactivos-dia-partido.",
+ "fechas": ["20261203"],
+ "equipos": ["KC", "LA"],
+ "inactivos_conocidos": {},
+ "hasta_utc": "2026-12-04T01:45:00Z",
+ "cada_min": 5
+}
