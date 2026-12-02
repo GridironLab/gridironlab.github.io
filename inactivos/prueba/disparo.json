@@ -1,5 +1,5 @@
 {
- "nota": "Prueba 1 (2 dic 2026): partidos ya jugados con inactivos conocidos (NYG @ IND y NO @ CIN, 29 nov) + KC @ LA (3 dic) como línea base antes de que salga su lista. Cambiar este archivo en la rama inspector/inactivos-dia-partido dispara la Action.",
+ "nota": "Prueba 2 (2 dic 2026, extracción corregida): partidos ya jugados con inactivos conocidos (NYG @ IND y NO @ CIN, 29 nov) + KC @ LA (3 dic) como línea base antes de que salga su lista. Cambiar este archivo en la rama inspector/inactivos-dia-partido dispara la Action.",
  "fechas": ["20261129", "20261203"],
  "equipos": ["NYG", "IND", "NO", "CIN", "KC", "LA"],
  "inactivos_conocidos": {"NYG": ["Theo Johnson"], "CIN": ["Tee Higgins"], "NO": ["CJ Donaldson"]},

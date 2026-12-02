@@ -158,7 +158,9 @@ def f_espn_summary(p):
 
 
 def f_espn_core_roster(p):
-    """API 'core' de ESPN: roster del partido por equipo, con campos tipo active/didNotPlay."""
+    """API 'core' de ESPN: roster del partido por equipo. Prueba 1 mostró que 'active' es False para
+    todos y que 'didNotPlay' es True para 5-7 por equipo: se toma didNotPlay == True y se resuelve el
+    nombre completo con la liga 'athlete.$ref'."""
     inact, detalles, ejemplo = {}, [], {}
     for lado in ("visita", "local"):
         t = p[lado]
@@ -168,31 +170,25 @@ def f_espn_core_roster(p):
         if err:
             detalles.append(f"{t['gl']}: {err}")
             continue
-        entradas = j.get("entries") or j.get("items") or []
+        entradas = j.get("entries") or []
         if not entradas:
             detalles.append(f"{t['gl']}: HTTP {cod}, sin 'entries' (claves: {', '.join(sorted(j.keys()))})")
             continue
-        campos = sorted(entradas[0].keys())
-        ejemplo[t["gl"]] = recortar(entradas[0], 500)
-        cuenta = {}
-        for e in entradas:
-            for c in ("active", "didNotPlay", "starter", "valid"):
-                if c in e:
-                    cuenta.setdefault(c, {}).setdefault(str(e[c]), 0)
-                    cuenta[c][str(e[c])] += 1
-            if e.get("active") is False or e.get("didNotPlay") is True:
-                nom = e.get("displayName") or (e.get("athlete") or {}).get("displayName") or e.get("playerId")
-                inact.setdefault(t["gl"], []).append(str(nom))
-        detalles.append(f"{t['gl']}: HTTP {cod}, {len(entradas)} entradas; campos {campos}; conteos {cuenta}")
-    # Si los nombres vienen como $ref (solo id), se resuelven unos pocos para ver el formato
-    for eq, noms in inact.items():
-        for i, n in enumerate(noms[:12]):
-            if n.isdigit():
-                cod, a, err = pedir(f"https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/{n}",
-                                    como_json=True)
-                if not err:
-                    noms[i] = a.get("displayName", n)
-    ok = any("HTTP" in d and "sin 'entries'" not in d for d in detalles)
+        dnp = [e for e in entradas if e.get("didNotPlay") is True]
+        nombres = []
+        for e in dnp:
+            ref = ((e.get("athlete") or {}).get("$ref") or "").replace("http://", "https://")
+            nom = e.get("displayName")
+            if ref:
+                c2, a, e2 = pedir(ref, como_json=True)
+                if not e2:
+                    nom = a.get("displayName", nom)
+            nombres.append(nom)
+        if nombres:
+            inact[t["gl"]] = nombres
+            ejemplo[t["gl"]] = recortar(dnp[0], 400)
+        detalles.append(f"{t['gl']}: HTTP {cod}, {len(entradas)} entradas, didNotPlay=True: {len(dnp)}")
+    ok = any("entradas" in d for d in detalles)
     return {"ok": ok, "detalle": " | ".join(detalles), "inactivos": inact, "ejemplo": ejemplo}
 
 
@@ -223,8 +219,10 @@ def f_nfl_partido(p):
 
 
 def f_sitio_equipo(p):
-    """Sitio oficial de cada equipo: nota 'inactives' más reciente en /news/ y su texto."""
+    """Sitio oficial de cada equipo: nota de 'inactives' DE ESTA SEMANA en /news/ (la liga debe decir
+    week-<N>; una nota de otra semana no cuenta) y el texto de la nota desde su fecha de publicación."""
     inact, det, ej = {}, [], {}
+    sem = str(p["semana"])
     for lado in ("visita", "local"):
         eq = p[lado]["gl"]
         base = f"https://www.{SITIO[eq]}"
@@ -236,20 +234,23 @@ def f_sitio_equipo(p):
         for href in re.findall(r'href="([^"]+)"', h):
             if re.search(r"inactive", href, re.I) and href not in links:
                 links.append(href)
-        if not links:
-            det.append(f"{eq}: /news/ HTTP {cod}, ninguna liga con 'inactive' ({len(h)} bytes)")
+        buenas = [l for l in links if re.search(rf"week-?{sem}(?!\d)", l, re.I)]
+        if not buenas:
+            det.append(f"{eq}: /news/ HTTP {cod}; ligas con 'inactive': {len(links)}, de la semana {sem}: 0"
+                       + (f" (la más reciente: {links[0]})" if links else ""))
             continue
-        url = links[0] if links[0].startswith("http") else base + links[0]
+        url = buenas[0] if buenas[0].startswith("http") else base + buenas[0]
         cod2, h2, err2 = pedir(url)
         if err2:
             det.append(f"{eq}: {url} {err2}")
             continue
         t = texto_plano(h2)
-        i = t.lower().find("inactive")
-        trozo = t[i: i + 700] if i >= 0 else t[:300]
-        ej[eq] = {"url": url, "texto": trozo}
-        inact[eq] = [trozo]
-        det.append(f"{eq}: nota {url} (HTTP {cod2})")
+        m = re.search(r"[A-Z][a-z]{2} \d{1,2}, \d{4} at \d{1,2}:\d{2} [AP]M", t)
+        fecha = m.group(0) if m else "(sin fecha visible)"
+        cuerpo = t[m.end(): m.end() + 1500] if m else t[:1500]
+        ej[eq] = {"url": url, "publicada (hora del Este)": fecha, "texto": cuerpo}
+        inact[eq] = [t]          # texto completo de la nota, solo para validar nombres conocidos
+        det.append(f"{eq}: nota {url} (HTTP {cod2}, publicada {fecha})")
     return {"ok": bool(ej), "detalle": " | ".join(det), "inactivos": inact, "ejemplo": ej}
 
 
@@ -344,9 +345,9 @@ def escribir(cfg, partidos, rondas, primeras, errores):
     for r in rondas[-1] if rondas else []:
         L += [f"### {r['partido']} — {r['fuente']}",
               f"- Respondió: **{'sí' if r['ok'] else 'no'}** · {r['detalle']}",
-              f"- Inactivos que sacó: {recortar(r['inactivos'], 900) if r['inactivos'] else '(ninguno)'}",
+              f"- Inactivos que sacó: {('(texto de la nota: ver ejemplo)' if 'Sitio' in r['fuente'] else recortar(r['inactivos'], 900)) if r['inactivos'] else '(ninguno)'}",
               f"- Validación con inactivos conocidos: {r['validacion'] or '(sin conocidos para este partido)'}",
-              f"- Ejemplo del formato: `{recortar(r['ejemplo'], 900)}`", ""]
+              f"- Ejemplo del formato: `{recortar(r['ejemplo'], 2200)}`", ""]
     with open(base + ".md", "w", encoding="utf-8") as fh:
         fh.write("\n".join(L))
     print("\n".join(L))
