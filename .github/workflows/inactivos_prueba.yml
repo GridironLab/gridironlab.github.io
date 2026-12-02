@@ -1,0 +1,40 @@
+# Gridiron Lab — PRUEBA de fuentes de inactivos oficiales (falla F-02). Solo prueba: no publica nada.
+# Se dispara al cambiar inactivos/prueba/disparo.json en la rama inspector/inactivos-dia-partido
+# (se puede editar desde la web de GitHub). Guarda el reporte en inactivos/prueba/reportes/ de ESA rama.
+name: Inactivos (prueba de fuentes)
+
+on:
+  push:
+    branches: [inspector/inactivos-dia-partido]
+    paths:
+      - inactivos/prueba/disparo.json
+      - inactivos/prueba/probar_fuentes.py
+      - .github/workflows/inactivos_prueba.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inactivos-prueba
+  cancel-in-progress: false
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probar fuentes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 inactivos/prueba/probar_fuentes.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar el reporte en la rama de prueba (nunca en main)
+        if: always()
+        run: |
+          git config user.name "Gridiron Lab (inactivos prueba)"
+          git config user.email "noreply@anthropic.com"
+          git add inactivos/prueba/reportes
+          if git diff --cached --quiet; then echo "Sin reporte"; exit 0; fi
+          git commit -m "Inactivos (prueba): reporte $(date -u +%Y-%m-%d\ %H:%M) UTC"
+          git pull --rebase origin inspector/inactivos-dia-partido
+          git push origin HEAD:inspector/inactivos-dia-partido
