@@ -1,0 +1,312 @@
+{
+ "config": {
+  "nota": "Prueba 3 (jueves 3 dic 2026): sondeo de KC @ LA cada 5 min, de 16:45 a 19:45 CDMX (kickoff 19:15; lista oficial ~17:45). Mide a qué hora aparece la lista en cada fuente. Para dispararla: copiar este contenido a disparo.json en la rama inspector/inactivos-dia-partido.",
+  "fechas": [
+   "20261203"
+  ],
+  "equipos": [
+   "KC",
+   "LA"
+  ],
+  "inactivos_conocidos": {},
+  "hasta_utc": "2026-12-04T01:45:00Z",
+  "cada_min": 5
+ },
+ "partidos": [
+  {
+   "evento": "401873096",
+   "kickoff_utc": "2026-12-04T01:15Z",
+   "semana": 13,
+   "temporada": 2026,
+   "local": {
+    "espn": "LAR",
+    "gl": "LA",
+    "id": "14"
+   },
+   "visita": {
+    "espn": "KC",
+    "gl": "KC",
+    "id": "12"
+   },
+   "estado": "STATUS_SCHEDULED"
+  }
+ ],
+ "errores": [],
+ "primera_vez_con_lista": {
+  "KC @ LA · ESPN API core roster (sports.core.api)": "2026-12-03T22:41:20+00:00",
+  "KC @ LA · Sitio oficial de cada equipo (/news/)": "2026-12-03T23:56:49+00:00"
+ },
+ "rondas": [
+  [
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN API resumen (site.api)",
+    "hora_utc": "2026-12-03T22:41:19+00:00",
+    "ok": true,
+    "detalle": "HTTP 200; claves: againstTheSpread, article, boxscore, broadcasts, format, gameInfo, header, injuries, lastFiveGames, leaders, meta, news, odds, pickcenter, predictor, standings, ticketsInfo, videos, wallclockAvailable, winprobability; rutas con 'inactive': 0",
+    "inactivos": {},
+    "ejemplo": {
+     "rutas_inactive": [],
+     "reporte_lesiones": {
+      "LA": [
+       "Coleman Shelton [Out]",
+       "Bill Murray [Injured Reserve]",
+       "Davis Allen [Injured Reserve]",
+       "Davante Adams [Injured Reserve]",
+       "Terrance Ferguson [Injured Reserve]"
+      ],
+      "KC": [
+       "Joshua Ezeudu [Questionable]",
+       "Peter Woods [Questionable]",
+       "Jaylon Moore [Out]",
+       "Trey Smith [Out]",
+       "Omarr Norman-Lott [Out]"
+      ]
+     }
+    },
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN API core roster (sports.core.api)",
+    "hora_utc": "2026-12-03T22:41:20+00:00",
+    "ok": true,
+    "detalle": "KC: HTTP 200, 55 entradas, didNotPlay=True: 7 | LA: HTTP 200, 52 entradas, didNotPlay=True: 7",
+    "inactivos": {
+     "KC": [
+      "Jaylon Moore",
+      "Kenneth Walker III",
+      "Garrett Nussmeier",
+      "Marcus Harris",
+      "Omarr Norman-Lott",
+      "Diego Pounds",
+      "Melvin Smith Jr."
+     ],
+     "LA": [
+      "Coleman Shelton",
+      "Larrell Murchison",
+      "Stetson Bennett IV",
+      "Desjuan Johnson",
+      "Steve Avila",
+      "Darryl Peterson III",
+      "Ty Simpson"
+     ]
+    },
+    "ejemplo": {
+     "KC": "{\"playerId\": 4043041, \"period\": 0, \"active\": false, \"starter\": false, \"forPlayerId\": 0, \"jersey\": \"77\", \"valid\": false, \"athlete\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/4043041?lang=en&region=us\"}, \"position\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/46?lang=en&region=us\"}, \"didNotPlay\": true, \"displ …",
+     "LA": "{\"playerId\": 3052180, \"period\": 0, \"active\": false, \"starter\": false, \"forPlayerId\": 0, \"jersey\": \"65\", \"valid\": false, \"athlete\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3052180?lang=en&region=us\"}, \"position\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/4?lang=en&region=us\"}, \"didNotPlay\": true, \"displa …"
+    },
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN página del partido (cdn.espn.com xhr)",
+    "hora_utc": "2026-12-03T22:41:20+00:00",
+    "ok": true,
+    "detalle": "HTTP 200; rutas con 'inactive': 0",
+    "inactivos": {},
+    "ejemplo": [],
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "NFL.com página del partido",
+    "hora_utc": "2026-12-03T22:41:20+00:00",
+    "ok": true,
+    "detalle": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13: HTTP 200, 1183087 bytes, 'inactive' aparece 0 veces",
+    "inactivos": {},
+    "ejemplo": [],
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "Sitio oficial de cada equipo (/news/)",
+    "hora_utc": "2026-12-03T22:41:20+00:00",
+    "ok": false,
+    "detalle": "KC: /news/ HTTP 200; ligas con 'inactive': 8, de la semana 13: 0 (la más reciente: /news/week-12-inactive-players-chiefs-vs-bills) | LA: /news/ HTTP 200; ligas con 'inactive': 0, de la semana 13: 0",
+    "inactivos": {},
+    "ejemplo": {},
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "nflverse roster semanal (status INA)",
+    "hora_utc": "2026-12-03T22:41:21+00:00",
+    "ok": true,
+    "detalle": "archivo actualizado 2026-12-03T07:03:45Z; última semana en el archivo: 13",
+    "inactivos": {},
+    "ejemplo": [
+     "season",
+     "team",
+     "position",
+     "depth_chart_position",
+     "jersey_number",
+     "status",
+     "full_name",
+     "first_name",
+     "last_name",
+     "birth_date",
+     "height",
+     "weight"
+    ],
+    "validacion": {}
+   }
+  ],
+  [
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN API resumen (site.api)",
+    "hora_utc": "2026-12-04T01:42:36+00:00",
+    "ok": true,
+    "detalle": "HTTP 200; claves: againstTheSpread, boxscore, broadcasts, drives, format, gameInfo, header, injuries, leaders, meta, news, odds, pickcenter, standings, videos, wallclockAvailable, winprobability; rutas con 'inactive': 25",
+    "inactivos": {},
+    "ejemplo": {
+     "rutas_inactive": [
+      [
+       ".injuries[0].injuries[0].details.fantasyStatus.description",
+       "INACTIVE"
+      ],
+      [
+       ".injuries[0].injuries[0].details.fantasyStatus.abbreviation",
+       "INACTIVE"
+      ],
+      [
+       ".injuries[0].injuries[0].details.fantasyStatus.displayDescription",
+       "Inactive"
+      ],
+      [
+       ".injuries[0].injuries[1].details.fantasyStatus.description",
+       "INACTIVE"
+      ],
+      [
+       ".injuries[0].injuries[1].details.fantasyStatus.abbreviation",
+       "INACTIVE"
+      ],
+      [
+       ".injuries[0].injuries[1].details.fantasyStatus.displayDescription",
+       "Inactive"
+      ]
+     ],
+     "reporte_lesiones": {
+      "LA": [
+       "Ty Simpson [Out]",
+       "Coleman Shelton [Out]",
+       "Desjuan Johnson [Out]",
+       "Larrell Murchison [Out]",
+       "Darryl Peterson III [Out]"
+      ],
+      "KC": [
+       "Joshua Ezeudu [Out]",
+       "Harrison Butker [Out]",
+       "Peter Woods [Out]",
+       "Garrett Nussmeier [Out]",
+       "Jaylon Moore [Out]"
+      ]
+     }
+    },
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN API core roster (sports.core.api)",
+    "hora_utc": "2026-12-04T01:42:37+00:00",
+    "ok": true,
+    "detalle": "KC: HTTP 200, 56 entradas, didNotPlay=True: 7 | LA: HTTP 200, 53 entradas, didNotPlay=True: 5",
+    "inactivos": {
+     "KC": [
+      "Harrison Butker",
+      "Jaylon Moore",
+      "Trey Smith",
+      "Joshua Ezeudu",
+      "Garrett Nussmeier",
+      "Omarr Norman-Lott",
+      "Peter Woods"
+     ],
+     "LA": [
+      "Coleman Shelton",
+      "Larrell Murchison",
+      "Desjuan Johnson",
+      "Darryl Peterson III",
+      "Ty Simpson"
+     ]
+    },
+    "ejemplo": {
+     "KC": "{\"playerId\": 3055899, \"period\": 0, \"active\": false, \"starter\": false, \"forPlayerId\": 0, \"jersey\": \"7\", \"valid\": false, \"athlete\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3055899?lang=en&region=us\"}, \"position\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/22?lang=en&region=us\"}, \"didNotPlay\": true, \"displa …",
+     "LA": "{\"playerId\": 3052180, \"period\": 0, \"active\": false, \"starter\": false, \"forPlayerId\": 0, \"jersey\": \"65\", \"valid\": false, \"athlete\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/athletes/3052180?lang=en&region=us\"}, \"position\": {\"$ref\": \"http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/positions/45?lang=en&region=us\"}, \"didNotPlay\": true, \"displ …"
+    },
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "ESPN página del partido (cdn.espn.com xhr)",
+    "hora_utc": "2026-12-04T01:42:37+00:00",
+    "ok": true,
+    "detalle": "HTTP 200; rutas con 'inactive': 0",
+    "inactivos": {},
+    "ejemplo": [],
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "NFL.com página del partido",
+    "hora_utc": "2026-12-04T01:42:37+00:00",
+    "ok": true,
+    "detalle": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13: HTTP 200, 1019116 bytes, 'inactive' aparece 0 veces",
+    "inactivos": {},
+    "ejemplo": [],
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "Sitio oficial de cada equipo (/news/)",
+    "hora_utc": "2026-12-04T01:42:38+00:00",
+    "ok": true,
+    "detalle": "KC: nota https://www.chiefs.com/news/week-13-inactive-players-chiefs-vs-rams (HTTP 200, publicada Dec 03, 2026 at 05:51 PM) | LA: nota https://www.therams.com/news/coleman-shelton-and-larrell-murchison-among-rams-inactives-for-thursday-night-football-vs-chiefs-in-week-13-2026 (HTTP 200, publicada Dec 03, 2026 at 04:01 PM)",
+    "inactivos": {
+     "KC": [
+      "Week 13 Inactive Players | Chiefs vs. Rams Skip to main content Primary nav News Videos Photos Podcasts Schedule Team Stadium Community New Stadium Mobile App Entertainment Teams Kingdom Kids Fans Ways to Watch Yearbook Well-Being Playbook Next Gen Football International Tickets Shop Search Open menu button Action related nav Tickets Listen Watch Shop Secondary global links All News Longforms International Corporate News Chiefs History Soccer Chiefs Pulse Newsletter Advertising Kansas City Chiefs Official Team Website | Chiefs.com Inactive Players Presented by Week 13 Inactive Players | Chiefs vs. Rams All the inactive players for the Chiefs Week 13 matchup against the Los Angeles Rams Dec 03, 2026 at 05:51 PM Copied! Kansas City Chiefs 7 K Harrison Butker 19 QB Garrett Nussmeier (3rd QB) 55 DT Omarr Norman-Lott 65 G Trey Smith 73 OL Joshua Ezeudu 77 OL Jaylon Moore 99 DL Peter Woods Los Angeles Rams 15 (3rd) QB Ty Simpson 52 DE Larrell Murchison 59 OLB Darryl Peterson III 65 OL Coleman Shelton 94 OLB Desjuan Johnson Photos: Chiefs Arrive for Regular Season Week 13 vs. Rams Chiefs players arrive to SoFi Stadium to face the Los Angeles Rams in regular season Week 13. 1 / 35 Kansas City Chiefs wide receiver Rashee Rice (4) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 2 / 35 Kansas City Chiefs defensive end George Karlaftis (56) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 3 / 35 Kansas City Chiefs linebacker Cooper McDonald (44) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 4 / 35 Kansas City Chiefs place kicker Harrison Butker (7) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 5 / 35 Kansas City Chiefs linebacker Jeffrey Bassa (31) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 6 / 35 Kansas City Chiefs defensive back Nohl Williams (20) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 7 / 35 Kansas City Chiefs kicker Justin Tucker (42) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 8 / 35 Kansas City Chiefs running back Jaydn Ott (34) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 9 / 35 Kansas City Chiefs cornerback Mansoor Delane (5) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 10 / 35 Kansas City Chiefs defensive back Chamarri Conner (27) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 11 / 35 Kansas City Chiefs defensive tackle Marcus Harris (96) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 12 / 35 Kansas City Chiefs punter Matt Araiza (14) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 13 / 35 Kansas City Chiefs wide receiver Andrew Armstrong (85) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 14 / 35 Kansas City Chiefs quarterback Patrick Mahomes (15) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 15 / 35 Kansas City Chiefs quarterback Justin Fields (6) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 16 / 35 Kansas City Chiefs running back Emmett Johnson (10) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 17 / 35 Kansas City Chiefs quarterback Patrick Mahomes (15) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 18 / 35 Kansas City Chiefs running back Kenneth Walker (9) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 19 / 35 Kansas City Chiefs running back Kenneth Walker (9) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 20 / 35 Kansas City Chiefs linebacker Drue Tranquill (23) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 21 / 35 Kansas City Chiefs offensive lineman Hunter Nourzad (64) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 22 / 35 Kansas City Chiefs Head Coach Andy Reid prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 23 / 35 Kansas City Chiefs center Pete Nygra (50) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 24 / 35 Kansas City Chiefs wide receiver Xavier Worthy (1) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 25 / 35 Kansas City Chiefs offensive tackle Ethan Driskell (75) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 26 / 35 Kansas City Chiefs offensive tackle Kingsley Suamataia (76) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 27 / 35 Kansas City Chiefs tight end Travis Kelce (87) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 28 / 35 Kansas City Chiefs defensive back Jadon Canady (22) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 29 / 35 Kansas City Chiefs safety Alohi Gilman (17) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 30 / 35 Kansas City Chiefs defensive lineman Peter Woods (99) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 31 / 35 Kansas City Chiefs safety Xavier Nwankpa (29) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 32 / 35 Kansas City Chiefs defensive back Jaden Hicks (21) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 33 / 35 Kansas City Chiefs cornerback Melvin Smith (39) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. David Gray 34 / 35 Kansas City Chiefs cornerback Kristian Fulton (8) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 35 / 35 Kansas City Chiefs defensive end Felix Anudike-Uzomah (91) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders Advertising This Ad will close in 3 Related Content news Week 12 Inactive Players | Chiefs vs. Bills All the inactive players for the Chiefs Week 12 matchup against the Buffalo Bills news Week 11 Inactive Players | Cardinals vs. Chiefs All the inactive players for the Chiefs Week 11 matchup against the Arizona Cardinals news Week 10 Inactive Players | Chiefs vs. Falcons All the inactive players for the Chiefs Week 10 matchup against the Atlanta Falcons news Week 9 Inactive Players | Jets vs. Chiefs All the inactive players for the Chiefs Week 9 matchup against the New York Jets news Week 8 Inactive Players | Chiefs vs. Broncos All the inactive players for the Chiefs Week 8 matchup against the Denver Broncos news Week 7 Inactive Players | Chiefs vs. Seahawks All the inactive players for the Chiefs Week 7 matchup against the Seahawks news Week 6 Inactive Players | Chargers vs. Chiefs All the inactive players for the Chiefs Week 6 matchup against the Chargers news Week 4 Inactive Players | Chiefs vs. Raiders All the inactive players for the Chiefs Week 4 matchup against the Las Vegas Raiders news Week 3 Inactive Players | Chiefs vs. Dolphins All the inactive players for the Chiefs Week 3 matchup against the Miami Dolphins news Week 2 Inactive Players | Colts vs. Chiefs All the inactive players for the Chiefs Week 2 matchup against the Colts news Week 1 Inactive Players | Broncos vs. Chiefs All the inactive players for the Chiefs Week 1 matchup against the Denver Broncos Advertising Club Links Club Links TEAM Roster Transactions Injury Report Standings Stats Coaches Front Office Staff Hall of Honor News All News Longforms International Corporate News Chiefs Pulse Newsletter Videos The Franchise Work To Win Highlights Chiefs Rewind Mic'd Up Cheerleaders Community 24 Hours to Kickoff The Latest PHOTOS Gameday Player Practice Cheerleaders Fans Chiefs in the Community The Latest LISTEN Defending the Kingdom CHIEFS Contact Us Careers Privacy Statement Stadium Wi-Fi Policy Chiefs Pro Shop presented by VISA Arrowhead Art Collection Arrowhead Events Ticket Terms Become a Partner Fans Kingdom Kids 50/50 Raffle Mobile App Wallpapers Chiefs Kingdom Worldwide 3D Stadium Map Stadium Tours Prohibited & Permitted Items Clear Bag Policy Designated Driver Arrowhead Stadium TICKETS Tickets Home Season Tickets Groups Parking Mobile Ticketing Premium Seating & Suites Tailgating Options Arrowhead Events Hospitality Packages Ticket Exchange INTERNATIONAL Chiefs DACH Region Chiefs Mexico Chiefs España Chiefs Ireland Chiefs United Kingdom NFL Clubs NFL Clubs AFC North AFC East AFC South AFC West NFC North NFC East NFC South NFC West More NFL Sites More NFL Sites NFL Football Operations NFL Shop NFL On Location Pro Football Hall of Fame Licensing USA Football NFL Extra Points NFL Ticket Exchange DOWNLOAD APPS Download Apps Copyright © 2026 Kansas City Chiefs Legal Privacy Policy Terms of Use Contact us Accessibility Site Map Ad Choices Your Privacy Choices Cookie Settings Preference Center Big left arrow icon Big right arrow icon Close icon Copy Url Three dots icon Down arrow icon Email icon Email icon Exit Fullscreen icon External link icon Facebook logo Football icon Facebook logo Instagram logo Snapchat logo YouTube logo TikTok logo Spotify logo LinkedIn logo Grid icon Key icon Left arrow icon Link icon Location icon Mail icon Menu icon Open icon Phone icon Play icon Radio icon Rewind icon Right arrow icon Search icon Select icon Selected icon TV icon Up arrow icon User icon Audio icon Add to calendar icon NFC icon AFC icon NFL icon Carousel Icon List View Website Instagram Twitter Facebook Snapchat Shop Icon Profile Overlay Avatar Add Airplay Arrow Left Arrow Right Arrow Up Arrow Down Audio Back 5s Back 10s Back 30s Calendar Chart Check Down Left Right Up Chromecast Off Chromecast On Close Closed Captions Bench Off Bench On Broad Off Broad On Vertical Off Vertical On Comment Dock Done Download Draft Fantasy Filter Forward 5s Forward 10s Forward 30s Full Screen Off Full Screen On Gamepass Games Insights Key Leave Live Combine Draft Fantasy Menu Games Menu Network Menu News Menu Playoffs Menu Pro Bowl Menu Shop Menu Standings Menu Stats Menu Super Bowl Menu Teams Menu Tickets Menu More Horizontal More Vertical My Location Network News Pause play Multiple Players Single Player Playlist Playoffs Pro Bowl Purge Refresh Remove Search Settings Share Android Share Copy URL Share Email Share Facebook Share Instagram Share iOS Share Snapchat Share Twitter Skip Next Skip Previous Standings Star Stats Swap Teams Tickets Video Visibility Off Visibility On Volume Hi Volume Low Volume Medium Volume Mute Warning Website Caret down Caret up At News Play Audio Gallery Promo Chevron right The browser you are using is no longer supported on this site. It is highly recommended that you use the latest versions of a supported browser in order to receive an optimal viewing experience. The following browsers are supported: Chrome, Edge (v80 and later), Firefox and Safari. Got it!"
+     ],
+     "LA": [
+      "Rams offensive lineman Coleman Shelton and defensive end Larrell Murchison among Rams' inactives for Thursday Night Football vs. Chiefs in Week 13 Skip to main content Primary nav TEAM NEWS SCHEDULE VIDEO PHOTOS COMMUNITY GAMEDAY PARTNERS UNIFORMS RAMS FOOTBALL ACADEMY CHEERLEADERS RAMS FAN ZONE PODCASTS VAMOS RAMS MOBILE APP TICKETS SHOP Search Open menu button Action related nav TICKETS SOFI STADIUM RAMS SHOP NFL+ Secondary global links News Home Injury Updates Player Features From the Podium 5 Interesting Stats Community Historical SoFi Stadium Press Releases Spanish Media Information All News Advertising Rams News | Los Angeles Rams - therams.com Coleman Shelton and Larrell Murchison among Rams' inactives for Thursday Night Football vs. Chiefs in Week 13 Dec 03, 2026 at 04:01 PM Stu Jackson Senior Staff Writer Copied! INGLEWOOD, Calif. – Rams offensive lineman Coleman Shelton (hamstring) is inactive for tonight's game against the Chiefs at SoFi Stadium (5:15 p.m. PT, Amazon Prime Video). Shelton was already ruled out in advance of the contest, so that status does not come as a surprise. Also inactive for Los Angeles are quarterback Ty Simpson (emergency third QB), defensive end Larrell Murchison , outside linebacker Darryl Peterson III and outside linebacker Desjuan Johnson . For the Chiefs, defensive lineman Peter Woods (neck/ankle) and offensive lineman Joshua Ezeudu (foot) are inactive after being listed as questionable. Kicker Harrison Butker is also inactive, which means Justin Tucker – who was elevated from Kansas City's practice squad today – is up as its kicker tonight. Below are the inactives for both teams. LOS ANGELES RAMS 15 QB Ty Simpson (emergency 3rd QB) 52 DE Larrell Murchison 59 OLB Darryl Peterson III 65 OL Coleman Shelton (hamstring) 94 OLB Desjuan Johnson KANSAS CITY CHIEFS 7 K Harrison Butker 19 QB Garrett Nussmeier (emergency 3rd QB) 55 DT Omarr Norman-Lott (NIR-personal/knee) 65 G Trey Smith (ankle) 73 OL Joshua Ezeudu (foot) 77 OL Jaylon Moore (ankle) 99 DL Peter Woods (neck/ankle) ROSTER PHOTOS: Rams 2026 Roster Browse through the Los Angeles Rams' 2026 roster. 1 / 124 0 | OLB Byron Young 2 / 124 3 / 124 1 | CB Emmanuel Forbes Jr. 4 / 124 5 / 124 2 | S Jaylen McCollough 6 / 124 7 / 124 3 | S Kam Curl 8 / 124 9 / 124 4 | WR Konata Mumpfield 10 / 124 11 / 124 5 | S Kamren Kinchens 12 / 124 13 / 124 6 | WR CJ Daniels 14 / 124 15 / 124 8 | WR Tutu Atwell 16 / 124 17 / 124 9 | QB Matthew Stafford 18 / 124 19 / 124 10 | OLB Josaiah Stewart 20 / 124 21 / 124 12 | WR Puka Nacua 22 / 124 23 / 124 13 | QB Stetson Bennett IV 24 / 124 25 / 124 14 | WR Xavier Smith 26 / 124 27 / 124 15 | QB Ty Simpson 28 / 124 29 / 124 16 | K Joshua Karty 30 / 124 31 / 124 17 | WR Davante Adams 32 / 124 33 / 124 18 | TE Terrance Ferguson 34 / 124 35 / 124 19 | K Blake Grupe 36 / 124 37 / 124 19 | K Brandon McManus 38 / 124 39 / 124 20 | RB Ronnie Rivers 40 / 124 41 / 124 21 | CB Cam Lampkin 42 / 124 43 / 124 22 | CB Trent McDuffie 44 / 124 45 / 124 23 | RB Kyren Williams 46 / 124 47 / 124 24 | RB Blake Corum 48 / 124 49 / 124 30 | CB Josh Wallace 50 / 124 51 / 124 33 | RB Dean Connors 52 / 124 53 / 124 35 | CB Jaylen Watson 54 / 124 55 / 124 36 | S Maximus Pulley 56 / 124 36 | S Maximus Pulley 57 / 124 37 | S Quentin Lake 58 / 124 59 / 124 42 | P Ethan Evans 60 / 124 61 / 124 43 | TE Jack Stoll 62 / 124 63 / 124 44 | LB Grant Stuard 64 / 124 65 / 124 47 | OLB Wesley Bailey 66 / 124 67 / 124 48 | ILB Omar Speights 68 / 124 69 / 124 49 | LS Joe Cardona 70 / 124 71 / 124 50 | OL Beaux Limmer 72 / 124 73 / 124 52 | DE Larrell Murchison 74 / 124 75 / 124 53 | ILB Nate Landman 76 / 124 77 / 124 55 | DE Braden Fiske 78 / 124 79 / 124 56 | ILB Shaun Dolac 80 / 124 81 / 124 57 | DL Ty Hamilton 82 / 124 83 / 124 59 | OLB Darryl Peterson III 84 / 124 85 / 124 63 | OL Dylan McMahon 86 / 124 87 / 124 65 | OL Coleman Shelton 88 / 124 89 / 124 66 | OL Bill Murray 90 / 124 91 / 124 68 | OL David Quessenberry 92 / 124 93 / 124 69 | OL Kevin Dotson 94 / 124 95 / 124 71 | OL Warren McClendon Jr. 96 / 124 97 / 124 73 | OL Steve Avila 98 / 124 99 / 124 77 | OL Alaric Jackson 100 / 124 101 / 124 81 | WR Brennan Presley 102 / 124 103 / 124 84 | TE Colby Parkinson 104 / 124 105 / 124 86 | TE Max Klare 106 / 124 107 / 124 87 | TE Davis Allen 108 / 124 109 / 124 88 | WR Jordan Whittington 110 / 124 111 / 124 89 | TE Tyler Higbee 112 / 124 113 / 124 90 | DE Tyler Davis 114 / 124 115 / 124 91 | DE Kobie Turner 116 / 124 117 / 124 94 | DE Desjuan Johnson 118 / 124 119 / 124 95 | OLB Myles Garrett 120 / 124 121 / 124 97 | NT Poona Ford 122 / 124 123 / 124 99 | DE Aaron Donald 124 / 124 Advertising This Ad will close in 3 Related Content news Top Rams News: Previews and predictions for Rams vs Chiefs on Thursday Night Football at SoFi Stadium for Week 13 A look at some of the top Rams headlines from around the web on Thursday, Dec. 3, prior to Week 13. news Los Angeles Rams vs. Kansas City Chiefs: How to watch, listen to and live stream Thursday Night Football in Week 13 How to watch, listen to and stream the Rams' Week 13 matchup against the Chiefs on Thursday, Dec. 3. news 3 Keys to Winning for the Rams against the Chiefs in Week 13 on Thursday Night Football Here are 3 Keys to the Rams winning their Week 13 game against the Chiefs on Thursday Night Football, presented by The Law Offices of Jacob Emrani (CallJacob.com). news Injury Report, Week 13 vs. Chiefs: Coleman Shelton ruled out, Steve Avila good to go for Thursday Night Football Game statuses for Thursday night's Week 13 regular season game between the Rams and the Chiefs at SoFi Stadium. news Rams to battle the Chiefs in statement game under the SoFi Stadium lights | Game Preview Eight years after a Coliseum classic, the Kansas City Chiefs return to L.A. J.B. Long highlights cornerback Trent McDuffie's impact on this Los Angeles Rams' defense, Sean McVay's exceptional work with an ever-changing offense, and the challenge of slowing Chiefs quarterback Patrick Mahomes in a primetime SoFi showdown. news Max Klare: 'Whatever you're asked to do, you just got to do it to the highest level, because you never know when your opportunity might come' Rams tight end Max Klare is seeing increased playing time due to injuries in the tight end room and is looking forward to making the most of his opportunities. news Rams Power Rankings: Week 13 An aggregate look at where the Los Angeles Rams rank across different outlets in the sports media landscape heading into Week 13 against the Kansas City Chiefs. news 'Making up personnel groups on the fly': How the Rams overcame unforeseen injuries in-game against Packers in Week 12 In a 2026 season that has required all kinds of roster agility, that in-game problem solving against the Packers on Thanksgiving Eve was the Rams' greatest example yet. news 'Just like old times': Beaux Limmer learning from Coleman Shelton, back at center due to injuries Offensive lineman Beaux Limmer started 14 games at center his rookie year in 2024, and will return to that role after injuries to the offensive line. news 5 Interesting Stats from Rams' 26-13 Week 12 win over Packers: Blake Corum's career day, Kyren Williams finds the endzone again, and league-leading milestones for Nate Landman and Myles Garrett Here are five interesting stats from the Rams' 26-13 home win over the Packers, presented by DraftKings Daily Fantasy Sports. news 'Consistency is key': Konata Mumpfield's 2026 emergence a continuation of maximizing his opportunities as a rookie in 2025 Reliable when called upon in 2025, the Rams have been able to depend on second-year wide receiver Konata Mumpfield again, and often, in wake of injuries at the position in 2026. Advertising Club Links Club Links TEAM Roster Depth Chart Coaches Staff Stats Injury Report Transactions Partners Careers Schedule 2026 Schedule Standings NEWS All News Community Vamos Rams Mobile App Podcasts Super Bowl LVI Ring Training Camp Video All Videos Press Conferences Interviews Highlights Cheerleaders PHOTOS All Photos Cheerleaders Best of Galleries Gameday Practice Fans SoFi Stadium Community Wallpapers TICKETS Rams Account Manager Season Tickets Single Game Tickets SOFI STADIUM SoFi Stadium Info NFL Clubs NFL Clubs AFC North AFC East AFC South AFC West NFC North NFC East NFC South NFC West More NFL Sites More NFL Sites NFL Football Operations NFL Shop NFL On Location Pro Football Hall of Fame Licensing USA Football NFL Extra Points NFL Ticket Exchange Download apps Download Apps © 2026 Los Angeles Rams. All rights reserved Legal Privacy Policy Terms & Conditions Accessibility Contact Us Site Map Ad Choices Your Privacy Choices Cookie Settings Preference Center Big left arrow icon Big right arrow icon Close icon Copy Url Three dots icon Down arrow icon Email icon Email icon Exit Fullscreen icon External link icon Facebook logo Football icon Facebook logo Instagram logo Snapchat logo YouTube logo TikTok logo Spotify logo LinkedIn logo Grid icon Key icon Left arrow icon Link icon Location icon Mail icon Menu icon Open icon Phone icon Play icon Radio icon Rewind icon Right arrow icon Search icon Select icon Selected icon TV icon Up arrow icon User icon Audio icon Add to calendar icon NFC icon AFC icon NFL icon Carousel Icon List View Website Instagram Twitter Facebook Snapchat Shop Icon Profile Overlay Avatar Add Airplay Arrow Left Arrow Right Arrow Up Arrow Down Audio Back 5s Back 10s Back 30s Calendar Chart Check Down Left Right Up Chromecast Off Chromecast On Close Closed Captions Bench Off Bench On Broad Off Broad On Vertical Off Vertical On Comment Dock Done Download Draft Fantasy Filter Forward 5s Forward 10s Forward 30s Full Screen Off Full Screen On Gamepass Games Insights Key Leave Live Combine Draft Fantasy Menu Games Menu Network Menu News Menu Playoffs Menu Pro Bowl Menu Shop Menu Standings Menu Stats Menu Super Bowl Menu Teams Menu Tickets Menu More Horizontal More Vertical My Location Network News Pause play Multiple Players Single Player Playlist Playoffs Pro Bowl Purge Refresh Remove Search Settings Share Android Share Copy URL Share Email Share Facebook Share Instagram Share iOS Share Snapchat Share Twitter Skip Next Skip Previous Standings Star Stats Swap Teams Tickets Video Visibility Off Visibility On Volume Hi Volume Low Volume Medium Volume Mute Warning Website Caret down Caret up At News Play Audio Gallery Promo Chevron right The browser you are using is no longer supported on this site. It is highly recommended that you use the latest versions of a supported browser in order to receive an optimal viewing experience. The following browsers are supported: Chrome, Edge (v80 and later), Firefox and Safari. Got it!"
+     ]
+    },
+    "ejemplo": {
+     "KC": {
+      "url": "https://www.chiefs.com/news/week-13-inactive-players-chiefs-vs-rams",
+      "publicada (hora del Este)": "Dec 03, 2026 at 05:51 PM",
+      "texto": " Copied! Kansas City Chiefs 7 K Harrison Butker 19 QB Garrett Nussmeier (3rd QB) 55 DT Omarr Norman-Lott 65 G Trey Smith 73 OL Joshua Ezeudu 77 OL Jaylon Moore 99 DL Peter Woods Los Angeles Rams 15 (3rd) QB Ty Simpson 52 DE Larrell Murchison 59 OLB Darryl Peterson III 65 OL Coleman Shelton 94 OLB Desjuan Johnson Photos: Chiefs Arrive for Regular Season Week 13 vs. Rams Chiefs players arrive to SoFi Stadium to face the Los Angeles Rams in regular season Week 13. 1 / 35 Kansas City Chiefs wide receiver Rashee Rice (4) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 2 / 35 Kansas City Chiefs defensive end George Karlaftis (56) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 3 / 35 Kansas City Chiefs linebacker Cooper McDonald (44) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 4 / 35 Kansas City Chiefs place kicker Harrison Butker (7) prior to the Week 13 NFL Football game between the Kansas City Chiefs and the Los Angeles Rams at SoFi Stadium in Los Angeles, CA on Thursday, December 3, 2026. Steve Sanders 5 / 35 Kansas City Chiefs linebacker Jeffrey Bassa (31) prior to the Week 13 NFL Football game betw"
+     },
+     "LA": {
+      "url": "https://www.therams.com/news/coleman-shelton-and-larrell-murchison-among-rams-inactives-for-thursday-night-football-vs-chiefs-in-week-13-2026",
+      "publicada (hora del Este)": "Dec 03, 2026 at 04:01 PM",
+      "texto": " Stu Jackson Senior Staff Writer Copied! INGLEWOOD, Calif. – Rams offensive lineman Coleman Shelton (hamstring) is inactive for tonight's game against the Chiefs at SoFi Stadium (5:15 p.m. PT, Amazon Prime Video). Shelton was already ruled out in advance of the contest, so that status does not come as a surprise. Also inactive for Los Angeles are quarterback Ty Simpson (emergency third QB), defensive end Larrell Murchison , outside linebacker Darryl Peterson III and outside linebacker Desjuan Johnson . For the Chiefs, defensive lineman Peter Woods (neck/ankle) and offensive lineman Joshua Ezeudu (foot) are inactive after being listed as questionable. Kicker Harrison Butker is also inactive, which means Justin Tucker – who was elevated from Kansas City's practice squad today – is up as its kicker tonight. Below are the inactives for both teams. LOS ANGELES RAMS 15 QB Ty Simpson (emergency 3rd QB) 52 DE Larrell Murchison 59 OLB Darryl Peterson III 65 OL Coleman Shelton (hamstring) 94 OLB Desjuan Johnson KANSAS CITY CHIEFS 7 K Harrison Butker 19 QB Garrett Nussmeier (emergency 3rd QB) 55 DT Omarr Norman-Lott (NIR-personal/knee) 65 G Trey Smith (ankle) 73 OL Joshua Ezeudu (foot) 77 OL Jaylon Moore (ankle) 99 DL Peter Woods (neck/ankle) ROSTER PHOTOS: Rams 2026 Roster Browse through the Los Angeles Rams' 2026 roster. 1 / 124 0 | OLB Byron Young 2 / 124 3 / 124 1 | CB Emmanuel Forbes Jr. 4 / 124 5 / 124 2 | S Jaylen McCollough 6 / 124 7 / 124 3 | S Kam Curl 8 / 124 9 / 124 4 | WR K"
+     }
+    },
+    "validacion": {}
+   },
+   {
+    "partido": "KC @ LA",
+    "fuente": "nflverse roster semanal (status INA)",
+    "hora_utc": "2026-12-04T01:42:38+00:00",
+    "ok": true,
+    "detalle": "archivo actualizado 2026-12-03T07:03:45Z; última semana en el archivo: 13",
+    "inactivos": {},
+    "ejemplo": [
+     "season",
+     "team",
+     "position",
+     "depth_chart_position",
+     "jersey_number",
+     "status",
+     "full_name",
+     "first_name",
+     "last_name",
+     "birth_date",
+     "height",
+     "weight"
+    ],
+    "validacion": {}
+   }
+  ]
+ ]
+}
