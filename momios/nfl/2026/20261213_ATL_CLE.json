@@ -1,0 +1,541 @@
+{
+"fuente": "The Odds API (región us; mediana de las casas)",
+"evento": "f7fba6b1804e02292ee0ce4738484258",
+"kickoff_utc": "2026-12-13T18:00:00Z",
+"fecha_et": "2026-12-13",
+"visita": "ATL",
+"local": "CLE",
+"foto_utc": "2026-12-12T09:42:27Z",
+"casas": [
+"betmgm",
+"betonlineag",
+"betrivers",
+"bovada",
+"circasports",
+"draftkings",
+"fanatics",
+"fanduel",
+"williamhill_us"
+],
+"lineas": [
+{
+"jugador": "Andy Dalton",
+"stat": "passing_yards",
+"linea": 168.0,
+"p": 0.4781,
+"min": 164.5,
+"max": 199.5,
+"casas": 8
+},
+{
+"jugador": "Andy Dalton",
+"stat": "rushing_yards",
+"linea": 1.5,
+"p": 0.4977,
+"min": 0.5,
+"max": 5.5,
+"casas": 5,
+"precio_mas": 1.909,
+"precio_menos": 1.84
+},
+{
+"jugador": "Andy Dalton",
+"stat": "td",
+"linea": null,
+"p": 0.0572,
+"sin_vig": false,
+"casas": 8,
+"precio": 17.5
+},
+{
+"jugador": "Austin Hooper",
+"stat": "td",
+"linea": null,
+"p": 0.1181,
+"sin_vig": false,
+"casas": 8,
+"precio": 8.5
+},
+{
+"jugador": "Beaux Collins",
+"stat": "td",
+"linea": null,
+"p": 0.0667,
+"sin_vig": false,
+"casas": 1,
+"precio": 15.0
+},
+{
+"jugador": "Bijan Robinson",
+"stat": "receiving_yards",
+"linea": 27.5,
+"p": 0.4995,
+"min": 27.5,
+"max": 29.5,
+"casas": 7,
+"precio_mas": 1.873,
+"precio_menos": 1.873
+},
+{
+"jugador": "Bijan Robinson",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.537,
+"min": 3.5,
+"max": 3.5,
+"casas": 7,
+"precio_mas": 1.772,
+"precio_menos": 2.0
+},
+{
+"jugador": "Bijan Robinson",
+"stat": "rushing_yards",
+"linea": 87.5,
+"p": 0.5011,
+"min": 86.5,
+"max": 107.5,
+"casas": 8,
+"precio_mas": 1.885,
+"precio_menos": 1.893
+},
+{
+"jugador": "Bijan Robinson",
+"stat": "td",
+"linea": null,
+"p": 0.4892,
+"sin_vig": true,
+"casas": 9,
+"precio": 1.833
+},
+{
+"jugador": "Blake Whiteheart",
+"stat": "td",
+"linea": null,
+"p": 0.0607,
+"sin_vig": false,
+"casas": 8,
+"precio": 16.5
+},
+{
+"jugador": "Carsen Ryan",
+"stat": "td",
+"linea": null,
+"p": 0.0371,
+"sin_vig": false,
+"casas": 8,
+"precio": 27.0
+},
+{
+"jugador": "Charlie Woerner",
+"stat": "td",
+"linea": null,
+"p": 0.1176,
+"sin_vig": false,
+"casas": 7,
+"precio": 8.5
+},
+{
+"jugador": "Chris Blair",
+"stat": "td",
+"linea": null,
+"p": 0.0588,
+"sin_vig": false,
+"casas": 8,
+"precio": 17.0
+},
+{
+"jugador": "Denzel Boston",
+"stat": "receiving_yards",
+"linea": 33.5,
+"p": 0.5019,
+"min": 28.5,
+"max": 43.5,
+"casas": 9,
+"precio_mas": 1.877,
+"precio_menos": 1.893
+},
+{
+"jugador": "Denzel Boston",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.526,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 1.778,
+"precio_menos": 1.99
+},
+{
+"jugador": "Denzel Boston",
+"stat": "td",
+"linea": null,
+"p": 0.2057,
+"sin_vig": true,
+"casas": 9,
+"precio": 4.4
+},
+{
+"jugador": "Dillon Bell",
+"stat": "td",
+"linea": null,
+"p": 0.0476,
+"sin_vig": false,
+"casas": 5,
+"precio": 21.0
+},
+{
+"jugador": "Drake London",
+"stat": "receiving_yards",
+"linea": 56.5,
+"p": 0.5021,
+"min": 55.5,
+"max": 65.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Drake London",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.4867,
+"min": 4.5,
+"max": 4.5,
+"casas": 8,
+"precio_mas": 1.943,
+"precio_menos": 1.82
+},
+{
+"jugador": "Drake London",
+"stat": "td",
+"linea": null,
+"p": 0.2857,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.5
+},
+{
+"jugador": "Dylan Sampson",
+"stat": "receiving_yards",
+"linea": 18.5,
+"p": 0.5034,
+"min": 17.5,
+"max": 20.5,
+"casas": 5,
+"precio_mas": 1.862,
+"precio_menos": 1.909
+},
+{
+"jugador": "Dylan Sampson",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.5512,
+"min": 2.5,
+"max": 2.5,
+"casas": 5,
+"precio_mas": 1.676,
+"precio_menos": 2.15
+},
+{
+"jugador": "Dylan Sampson",
+"stat": "rushing_yards",
+"linea": 48.5,
+"p": 0.4987,
+"min": 46.5,
+"max": 58.5,
+"casas": 6,
+"precio_mas": 1.893,
+"precio_menos": 1.877
+},
+{
+"jugador": "Dylan Sampson",
+"stat": "td",
+"linea": null,
+"p": 0.3721,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.6
+},
+{
+"jugador": "Harold Fannin Jr.",
+"stat": "receiving_yards",
+"linea": 40.5,
+"p": 0.4994,
+"min": 37.5,
+"max": 50.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Harold Fannin Jr.",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.5232,
+"min": 3.5,
+"max": 4.5,
+"casas": 7,
+"precio_mas": 1.833,
+"precio_menos": 1.926
+},
+{
+"jugador": "Harold Fannin Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.2388,
+"sin_vig": true,
+"casas": 9,
+"precio": 3.65
+},
+{
+"jugador": "Isaiah Bond",
+"stat": "td",
+"linea": null,
+"p": 0.0556,
+"sin_vig": false,
+"casas": 8,
+"precio": 18.0
+},
+{
+"jugador": "Jahan Dotson",
+"stat": "receiving_yards",
+"linea": 20.5,
+"p": 0.4979,
+"min": 19.5,
+"max": 21.5,
+"casas": 6,
+"precio_mas": 1.885,
+"precio_menos": 1.87
+},
+{
+"jugador": "Jahan Dotson",
+"stat": "receptions",
+"linea": 1.5,
+"p": 0.5194,
+"min": 1.5,
+"max": 1.5,
+"casas": 6,
+"precio_mas": 1.8,
+"precio_menos": 1.957
+},
+{
+"jugador": "Jahan Dotson",
+"stat": "td",
+"linea": null,
+"p": 0.1356,
+"sin_vig": false,
+"casas": 8,
+"precio": 7.375
+},
+{
+"jugador": "Jam Miller",
+"stat": "td",
+"linea": null,
+"p": 0.0714,
+"sin_vig": false,
+"casas": 5,
+"precio": 14.0
+},
+{
+"jugador": "Jerry Jeudy",
+"stat": "td",
+"linea": null,
+"p": 0.125,
+"sin_vig": false,
+"casas": 8,
+"precio": 8.0
+},
+{
+"jugador": "Jimmy Horn Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.0714,
+"sin_vig": false,
+"casas": 1,
+"precio": 14.0
+},
+{
+"jugador": "KC Concepcion",
+"stat": "receiving_yards",
+"linea": 34.5,
+"p": 0.5005,
+"min": 34.5,
+"max": 44.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "KC Concepcion",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.509,
+"min": 3.5,
+"max": 3.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "KC Concepcion",
+"stat": "td",
+"linea": null,
+"p": 0.2273,
+"sin_vig": true,
+"casas": 9,
+"precio": 4.1
+},
+{
+"jugador": "Khalil Herbert",
+"stat": "td",
+"linea": null,
+"p": 0.0455,
+"sin_vig": false,
+"casas": 8,
+"precio": 22.0
+},
+{
+"jugador": "Kyle Pitts",
+"stat": "receiving_yards",
+"linea": 21.5,
+"p": 0.4995,
+"min": 19.5,
+"max": 22.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.873
+},
+{
+"jugador": "Kyle Pitts",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.529,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 1.785,
+"precio_menos": 1.98
+},
+{
+"jugador": "Kyle Pitts",
+"stat": "td",
+"linea": null,
+"p": 0.1703,
+"sin_vig": false,
+"casas": 8,
+"precio": 5.875
+},
+{
+"jugador": "Malachi Corley",
+"stat": "td",
+"linea": null,
+"p": 0.0526,
+"sin_vig": false,
+"casas": 8,
+"precio": 19.0
+},
+{
+"jugador": "Michael Burton",
+"stat": "td",
+"linea": null,
+"p": 0.05,
+"sin_vig": false,
+"casas": 1,
+"precio": 20.0
+},
+{
+"jugador": "Nick Muse",
+"stat": "td",
+"linea": null,
+"p": 0.0526,
+"sin_vig": false,
+"casas": 7,
+"precio": 19.0
+},
+{
+"jugador": "Olamide Zaccheaus",
+"stat": "td",
+"linea": null,
+"p": 0.0871,
+"sin_vig": false,
+"casas": 8,
+"precio": 11.5
+},
+{
+"jugador": "Raheim Sanders",
+"stat": "rushing_yards",
+"linea": 29.5,
+"p": 0.505,
+"min": 28.5,
+"max": 38.5,
+"casas": 5,
+"precio_mas": 1.852,
+"precio_menos": 1.889
+},
+{
+"jugador": "Raheim Sanders",
+"stat": "td",
+"linea": null,
+"p": 0.2857,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.5
+},
+{
+"jugador": "Shedeur Sanders",
+"stat": "passing_yards",
+"linea": 181.0,
+"p": 0.4775,
+"min": 180.5,
+"max": 210.5,
+"casas": 8
+},
+{
+"jugador": "Shedeur Sanders",
+"stat": "rushing_yards",
+"linea": 29.5,
+"p": 0.499,
+"min": 27.5,
+"max": 37.5,
+"casas": 7,
+"precio_mas": 1.893,
+"precio_menos": 1.877
+},
+{
+"jugador": "Shedeur Sanders",
+"stat": "td",
+"linea": null,
+"p": 0.1973,
+"sin_vig": true,
+"casas": 9,
+"precio": 4.9
+},
+{
+"jugador": "Tylan Wallace",
+"stat": "td",
+"linea": null,
+"p": 0.0833,
+"sin_vig": false,
+"casas": 8,
+"precio": 12.0
+},
+{
+"jugador": "Zachariah Branch",
+"stat": "td",
+"linea": null,
+"p": 0.0909,
+"sin_vig": false,
+"casas": 8,
+"precio": 11.0
+},
+{
+"jugador": "Zaire Mitchell-Paden",
+"stat": "td",
+"linea": null,
+"p": 0.0308,
+"sin_vig": false,
+"casas": 6,
+"precio": 32.5
+}
+]
+}
