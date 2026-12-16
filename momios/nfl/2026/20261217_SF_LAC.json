@@ -1,0 +1,612 @@
+{
+"fuente": "The Odds API (región us; mediana de las casas)",
+"evento": "790af233087803c297861901ffa271d7",
+"kickoff_utc": "2026-12-18T01:15:00Z",
+"fecha_et": "2026-12-17",
+"visita": "SF",
+"local": "LAC",
+"foto_utc": "2026-12-16T21:10:00Z",
+"casas": [
+"betmgm",
+"betonlineag",
+"betrivers",
+"bovada",
+"circasports",
+"draftkings",
+"fanatics",
+"fanduel",
+"williamhill_us"
+],
+"lineas": [
+{
+"jugador": "Alec Ingold",
+"stat": "td",
+"linea": null,
+"p": 0.0385,
+"sin_vig": false,
+"casas": 1,
+"precio": 26.0
+},
+{
+"jugador": "Amar Johnson",
+"stat": "td",
+"linea": null,
+"p": 0.069,
+"sin_vig": false,
+"casas": 1,
+"precio": 14.5
+},
+{
+"jugador": "Brandin Cooks",
+"stat": "td",
+"linea": null,
+"p": 0.0769,
+"sin_vig": false,
+"casas": 7,
+"precio": 13.0
+},
+{
+"jugador": "Brayden Willis",
+"stat": "td",
+"linea": null,
+"p": 0.0435,
+"sin_vig": false,
+"casas": 7,
+"precio": 23.0
+},
+{
+"jugador": "Brock Purdy",
+"stat": "passing_yards",
+"linea": 264.0,
+"p": 0.4818,
+"min": 262.5,
+"max": 293.5,
+"casas": 8
+},
+{
+"jugador": "Brock Purdy",
+"stat": "rushing_yards",
+"linea": 18.5,
+"p": 0.5061,
+"min": 18.5,
+"max": 19.5,
+"casas": 8,
+"precio_mas": 1.847,
+"precio_menos": 1.909
+},
+{
+"jugador": "Brock Purdy",
+"stat": "td",
+"linea": null,
+"p": 0.2083,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.8
+},
+{
+"jugador": "Charlie Kolar",
+"stat": "td",
+"linea": null,
+"p": 0.1081,
+"sin_vig": false,
+"casas": 8,
+"precio": 9.25
+},
+{
+"jugador": "Christian McCaffrey",
+"stat": "receiving_yards",
+"linea": 32.5,
+"p": 0.4988,
+"min": 32.5,
+"max": 42.5,
+"casas": 8,
+"precio_mas": 1.885,
+"precio_menos": 1.873
+},
+{
+"jugador": "Christian McCaffrey",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.5492,
+"min": 3.5,
+"max": 3.5,
+"casas": 7,
+"precio_mas": 1.704,
+"precio_menos": 2.09
+},
+{
+"jugador": "Christian McCaffrey",
+"stat": "rushing_yards",
+"linea": 64.0,
+"p": 0.4846,
+"min": 62.5,
+"max": 74.5,
+"casas": 8
+},
+{
+"jugador": "Christian McCaffrey",
+"stat": "td",
+"linea": null,
+"p": 0.75,
+"sin_vig": false,
+"casas": 8,
+"precio": 1.333
+},
+{
+"jugador": "David Njoku",
+"stat": "receiving_yards",
+"linea": 21.5,
+"p": 0.4953,
+"min": 21.5,
+"max": 23.5,
+"casas": 7,
+"precio_mas": 1.893,
+"precio_menos": 1.87
+},
+{
+"jugador": "David Njoku",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.544,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 1.735,
+"precio_menos": 2.045
+},
+{
+"jugador": "David Njoku",
+"stat": "td",
+"linea": null,
+"p": 0.2273,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.4
+},
+{
+"jugador": "Deebo Samuel",
+"stat": "receiving_yards",
+"linea": 37.5,
+"p": 0.4956,
+"min": 35.5,
+"max": 45.5,
+"casas": 6,
+"precio_mas": 1.893,
+"precio_menos": 1.855
+},
+{
+"jugador": "Deebo Samuel",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.5046,
+"min": 3.5,
+"max": 3.5,
+"casas": 6,
+"precio_mas": 1.862,
+"precio_menos": 1.893
+},
+{
+"jugador": "Deebo Samuel",
+"stat": "rushing_yards",
+"linea": 7.5,
+"p": 0.5007,
+"min": 5.5,
+"max": 8.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Deebo Samuel",
+"stat": "td",
+"linea": null,
+"p": 0.3425,
+"sin_vig": false,
+"casas": 7,
+"precio": 2.92
+},
+{
+"jugador": "Demarcus Robinson",
+"stat": "td",
+"linea": null,
+"p": 0.0909,
+"sin_vig": false,
+"casas": 7,
+"precio": 11.0
+},
+{
+"jugador": "Derius Davis",
+"stat": "td",
+"linea": null,
+"p": 0.0769,
+"sin_vig": false,
+"casas": 8,
+"precio": 13.0
+},
+{
+"jugador": "George Kittle",
+"stat": "receiving_yards",
+"linea": 53.5,
+"p": 0.5036,
+"min": 53.5,
+"max": 64.5,
+"casas": 7,
+"precio_mas": 1.866,
+"precio_menos": 1.889
+},
+{
+"jugador": "George Kittle",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.4406,
+"min": 4.5,
+"max": 4.5,
+"casas": 7,
+"precio_mas": 2.125,
+"precio_menos": 1.669
+},
+{
+"jugador": "George Kittle",
+"stat": "td",
+"linea": null,
+"p": 0.4878,
+"sin_vig": false,
+"casas": 8,
+"precio": 2.05
+},
+{
+"jugador": "Jacob Cowing",
+"stat": "td",
+"linea": null,
+"p": 0.0588,
+"sin_vig": false,
+"casas": 7,
+"precio": 17.0
+},
+{
+"jugador": "Jaleel McLaughlin",
+"stat": "td",
+"linea": null,
+"p": 0.0435,
+"sin_vig": false,
+"casas": 7,
+"precio": 23.0
+},
+{
+"jugador": "James Jordan",
+"stat": "td",
+"linea": null,
+"p": 0.0286,
+"sin_vig": false,
+"casas": 8,
+"precio": 35.0
+},
+{
+"jugador": "Jordan Watkins",
+"stat": "td",
+"linea": null,
+"p": 0.0909,
+"sin_vig": false,
+"casas": 7,
+"precio": 11.0
+},
+{
+"jugador": "Justin Herbert",
+"stat": "passing_yards",
+"linea": 219.5,
+"p": 0.509,
+"min": 212.5,
+"max": 251.5,
+"casas": 9,
+"precio_mas": 1.855,
+"precio_menos": 1.922
+},
+{
+"jugador": "Justin Herbert",
+"stat": "rushing_yards",
+"linea": 26.0,
+"p": 0.4792,
+"min": 24.5,
+"max": 35.5,
+"casas": 8
+},
+{
+"jugador": "Justin Herbert",
+"stat": "td",
+"linea": null,
+"p": 0.1762,
+"sin_vig": false,
+"casas": 8,
+"precio": 5.675
+},
+{
+"jugador": "Kaelon Black",
+"stat": "rushing_yards",
+"linea": 30.5,
+"p": 0.5006,
+"min": 29.5,
+"max": 40.5,
+"casas": 8,
+"precio_mas": 1.909,
+"precio_menos": 1.893
+},
+{
+"jugador": "Kaelon Black",
+"stat": "td",
+"linea": null,
+"p": 0.2721,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.675
+},
+{
+"jugador": "KeAndre Lambert-Smith",
+"stat": "td",
+"linea": null,
+"p": 0.067,
+"sin_vig": false,
+"casas": 8,
+"precio": 15.0
+},
+{
+"jugador": "Keaton Mitchell",
+"stat": "td",
+"linea": null,
+"p": 0.0976,
+"sin_vig": false,
+"casas": 8,
+"precio": 10.25
+},
+{
+"jugador": "Keenan Allen",
+"stat": "receiving_yards",
+"linea": 30.5,
+"p": 0.496,
+"min": 29.5,
+"max": 40.5,
+"casas": 7,
+"precio_mas": 1.881,
+"precio_menos": 1.881
+},
+{
+"jugador": "Keenan Allen",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.5912,
+"min": 2.5,
+"max": 3.5,
+"casas": 7,
+"precio_mas": 1.581,
+"precio_menos": 2.3
+},
+{
+"jugador": "Keenan Allen",
+"stat": "td",
+"linea": null,
+"p": 0.2667,
+"sin_vig": false,
+"casas": 7,
+"precio": 3.75
+},
+{
+"jugador": "Kyle Juszczyk",
+"stat": "td",
+"linea": null,
+"p": 0.1,
+"sin_vig": false,
+"casas": 8,
+"precio": 10.0
+},
+{
+"jugador": "Ladd McConkey",
+"stat": "receiving_yards",
+"linea": 63.5,
+"p": 0.5107,
+"min": 62.5,
+"max": 74.5,
+"casas": 7,
+"precio_mas": 1.833,
+"precio_menos": 1.913
+},
+{
+"jugador": "Ladd McConkey",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.5684,
+"min": 4.5,
+"max": 5.5,
+"casas": 7,
+"precio_mas": 1.65,
+"precio_menos": 2.16
+},
+{
+"jugador": "Ladd McConkey",
+"stat": "td",
+"linea": null,
+"p": 0.3571,
+"sin_vig": false,
+"casas": 8,
+"precio": 2.8
+},
+{
+"jugador": "Luke Farrell",
+"stat": "td",
+"linea": null,
+"p": 0.1115,
+"sin_vig": false,
+"casas": 8,
+"precio": 9.0
+},
+{
+"jugador": "Luke Grimm",
+"stat": "td",
+"linea": null,
+"p": 0.0476,
+"sin_vig": false,
+"casas": 1,
+"precio": 21.0
+},
+{
+"jugador": "Mike Evans",
+"stat": "receiving_yards",
+"linea": 56.5,
+"p": 0.5013,
+"min": 55.5,
+"max": 66.5,
+"casas": 7,
+"precio_mas": 1.873,
+"precio_menos": 1.881
+},
+{
+"jugador": "Mike Evans",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.5749,
+"min": 3.5,
+"max": 4.5,
+"casas": 7,
+"precio_mas": 1.649,
+"precio_menos": 2.16
+},
+{
+"jugador": "Mike Evans",
+"stat": "td",
+"linea": null,
+"p": 0.4464,
+"sin_vig": false,
+"casas": 8,
+"precio": 2.24
+},
+{
+"jugador": "Omarion Hampton",
+"stat": "receiving_yards",
+"linea": 7.5,
+"p": 0.5005,
+"min": 7.5,
+"max": 8.5,
+"casas": 7,
+"precio_mas": 1.873,
+"precio_menos": 1.885
+},
+{
+"jugador": "Omarion Hampton",
+"stat": "receptions",
+"linea": 1.5,
+"p": 0.4922,
+"min": 1.5,
+"max": 1.5,
+"casas": 7,
+"precio_mas": 1.922,
+"precio_menos": 1.833
+},
+{
+"jugador": "Omarion Hampton",
+"stat": "rushing_yards",
+"linea": 57.5,
+"p": 0.5,
+"min": 56.5,
+"max": 68.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Omarion Hampton",
+"stat": "td",
+"linea": null,
+"p": 0.4728,
+"sin_vig": false,
+"casas": 8,
+"precio": 2.115
+},
+{
+"jugador": "Oronde Gadsden II",
+"stat": "td",
+"linea": null,
+"p": 0.0909,
+"sin_vig": false,
+"casas": 8,
+"precio": 11.0
+},
+{
+"jugador": "Quentin Johnston",
+"stat": "receiving_yards",
+"linea": 32.5,
+"p": 0.5059,
+"min": 31.5,
+"max": 42.5,
+"casas": 7,
+"precio_mas": 1.87,
+"precio_menos": 1.87
+},
+{
+"jugador": "Quentin Johnston",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.4614,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 2.055,
+"precio_menos": 1.735
+},
+{
+"jugador": "Quentin Johnston",
+"stat": "td",
+"linea": null,
+"p": 0.2222,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.5
+},
+{
+"jugador": "Scott Matlock",
+"stat": "td",
+"linea": null,
+"p": 0.0244,
+"sin_vig": false,
+"casas": 7,
+"precio": 41.0
+},
+{
+"jugador": "Theo Wease Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.0476,
+"sin_vig": false,
+"casas": 3,
+"precio": 21.0
+},
+{
+"jugador": "Tre Harris",
+"stat": "receiving_yards",
+"linea": 30.5,
+"p": 0.5023,
+"min": 30.5,
+"max": 40.5,
+"casas": 6,
+"precio_mas": 1.873,
+"precio_menos": 1.889
+},
+{
+"jugador": "Tre Harris",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.3964,
+"min": 2.5,
+"max": 3.5,
+"casas": 6,
+"precio_mas": 2.42,
+"precio_menos": 1.521
+},
+{
+"jugador": "Tre Harris",
+"stat": "td",
+"linea": null,
+"p": 0.2174,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.6
+}
+]
+}
