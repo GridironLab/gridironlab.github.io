@@ -1,0 +1,44 @@
+# Gridiron Lab — reloj de las fotos de momios (cierre y diaria) del repo privado gridironlab-datos.
+# GitHub se salta casi todas las corridas programadas de "Fotos de momios" (desde el 9 dic 2026: 2–3 al día),
+# así que este reloj duerme hasta 20 y 7 min antes de cada kickoff (y hasta las 12:25 CDMX para la diaria) y
+# lanza fotos.yml a mano (workflow_dispatch), que GitHub no se salta. Detalle en momios/reloj.py.
+#
+# Vive aquí (repo público) porque los minutos de Actions son gratis; no ve ni guarda momios.
+# Arranca solo con cada subida a main (la tarea diaria sube todos los días ~11:52 CDMX), con el horario de
+# respaldo y a mano (Actions → "Reloj de fotos" → Run workflow). Cada corrida dura hasta ~5 h 30 y, si queda
+# trabajo, se relanza sola. Nunca hay dos a la vez (concurrency).
+#
+# Necesita el secreto DATOS_DISPATCH_TOKEN: token de grano fino solo para GridironLab/gridironlab-datos con
+# permiso "Actions: Read and write". Si falta, la corrida falla en rojo y GitHub te manda correo.
+name: Reloj de fotos
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "41 3,9,15,21 * * *"   # respaldo por si un día no hay subida; GitHub puede saltárselo, no importa
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write                   # para relanzarse a sí mismo (siguiente eslabón)
+
+concurrency:
+  group: reloj-fotos
+  cancel-in-progress: false        # el que está durmiendo termina su trabajo; el nuevo espera y vuelve a planear
+
+jobs:
+  reloj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: momios/reloj.py
+          sparse-checkout-cone-mode: false
+      - name: Dormir hasta cada foto y lanzarla
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          DATOS_DISPATCH_TOKEN: ${{ secrets.DATOS_DISPATCH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -u momios/reloj.py
