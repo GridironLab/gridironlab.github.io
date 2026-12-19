@@ -1,0 +1,574 @@
+{
+"fuente": "The Odds API (región us; mediana de las casas)",
+"evento": "1cb23c83ae4af84cffcdae6b31d06e83",
+"kickoff_utc": "2026-12-20T18:00:00Z",
+"fecha_et": "2026-12-20",
+"visita": "CLE",
+"local": "NYG",
+"foto_utc": "2026-12-19T12:23:17Z",
+"casas": [
+"betmgm",
+"betonlineag",
+"betrivers",
+"bovada",
+"circasports",
+"draftkings",
+"fanatics",
+"fanduel",
+"williamhill_us"
+],
+"lineas": [
+{
+"jugador": "Blake Whiteheart",
+"stat": "td",
+"linea": null,
+"p": 0.0597,
+"sin_vig": false,
+"casas": 8,
+"precio": 16.75
+},
+{
+"jugador": "Cam Skattebo",
+"stat": "receiving_yards",
+"linea": 6.5,
+"p": 0.4967,
+"min": 5.5,
+"max": 6.5,
+"casas": 7,
+"precio_mas": 1.893,
+"precio_menos": 1.87
+},
+{
+"jugador": "Cam Skattebo",
+"stat": "receptions",
+"linea": 1.5,
+"p": 0.3562,
+"min": 0.5,
+"max": 1.5,
+"casas": 7,
+"precio_mas": 2.64,
+"precio_menos": 1.46
+},
+{
+"jugador": "Cam Skattebo",
+"stat": "rushing_yards",
+"linea": 51.5,
+"p": 0.5033,
+"min": 48.5,
+"max": 51.5,
+"casas": 8,
+"precio_mas": 1.873,
+"precio_menos": 1.905
+},
+{
+"jugador": "Cam Skattebo",
+"stat": "td",
+"linea": null,
+"p": 0.396,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.45
+},
+{
+"jugador": "Carsen Ryan",
+"stat": "td",
+"linea": null,
+"p": 0.037,
+"sin_vig": false,
+"casas": 7,
+"precio": 27.0
+},
+{
+"jugador": "Chris Manhertz",
+"stat": "td",
+"linea": null,
+"p": 0.0323,
+"sin_vig": false,
+"casas": 8,
+"precio": 31.0
+},
+{
+"jugador": "Darnell Mooney",
+"stat": "td",
+"linea": null,
+"p": 0.1538,
+"sin_vig": false,
+"casas": 1,
+"precio": 6.5
+},
+{
+"jugador": "Denzel Boston",
+"stat": "receiving_yards",
+"linea": 33.5,
+"p": 0.5002,
+"min": 31.5,
+"max": 33.5,
+"casas": 6,
+"precio_mas": 1.87,
+"precio_menos": 1.87
+},
+{
+"jugador": "Denzel Boston",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.5065,
+"min": 2.5,
+"max": 2.5,
+"casas": 6,
+"precio_mas": 1.847,
+"precio_menos": 1.909
+},
+{
+"jugador": "Denzel Boston",
+"stat": "td",
+"linea": null,
+"p": 0.2597,
+"sin_vig": false,
+"casas": 7,
+"precio": 3.85
+},
+{
+"jugador": "Devin Singletary",
+"stat": "td",
+"linea": null,
+"p": 0.0714,
+"sin_vig": false,
+"casas": 8,
+"precio": 14.0
+},
+{
+"jugador": "Dylan Sampson",
+"stat": "receiving_yards",
+"linea": 28.0,
+"p": 0.5038,
+"min": 25.5,
+"max": 28.5,
+"casas": 6
+},
+{
+"jugador": "Dylan Sampson",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.5432,
+"min": 3.5,
+"max": 3.5,
+"casas": 6,
+"precio_mas": 1.728,
+"precio_menos": 2.05
+},
+{
+"jugador": "Dylan Sampson",
+"stat": "rushing_yards",
+"linea": 26.5,
+"p": 0.4954,
+"min": 22.5,
+"max": 26.5,
+"casas": 6,
+"precio_mas": 1.901,
+"precio_menos": 1.859
+},
+{
+"jugador": "Dylan Sampson",
+"stat": "td",
+"linea": null,
+"p": 0.2857,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.5
+},
+{
+"jugador": "Harold Fannin Jr.",
+"stat": "receiving_yards",
+"linea": 50.5,
+"p": 0.5003,
+"min": 48.5,
+"max": 53.5,
+"casas": 7,
+"precio_mas": 1.87,
+"precio_menos": 1.877
+},
+{
+"jugador": "Harold Fannin Jr.",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.546,
+"min": 4.5,
+"max": 5.5,
+"casas": 7,
+"precio_mas": 1.709,
+"precio_menos": 2.085
+},
+{
+"jugador": "Harold Fannin Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.3101,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.225
+},
+{
+"jugador": "Isaiah Bond",
+"stat": "td",
+"linea": null,
+"p": 0.0556,
+"sin_vig": false,
+"casas": 7,
+"precio": 18.0
+},
+{
+"jugador": "Isaiah Likely",
+"stat": "receiving_yards",
+"linea": 51.0,
+"p": 0.4981,
+"min": 49.5,
+"max": 51.5,
+"casas": 8
+},
+{
+"jugador": "Isaiah Likely",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.4742,
+"min": 4.5,
+"max": 4.5,
+"casas": 7,
+"precio_mas": 1.985,
+"precio_menos": 1.775
+},
+{
+"jugador": "Isaiah Likely",
+"stat": "td",
+"linea": null,
+"p": 0.334,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.9
+},
+{
+"jugador": "J.J. McCarthy",
+"stat": "passing_yards",
+"linea": 214.0,
+"p": 0.5022,
+"min": 210.5,
+"max": 217.5,
+"casas": 8
+},
+{
+"jugador": "J.J. McCarthy",
+"stat": "rushing_yards",
+"linea": 13.5,
+"p": 0.5023,
+"min": 12.5,
+"max": 13.5,
+"casas": 8,
+"precio_mas": 1.87,
+"precio_menos": 1.897
+},
+{
+"jugador": "J.J. McCarthy",
+"stat": "td",
+"linea": null,
+"p": 0.1168,
+"sin_vig": true,
+"casas": 9,
+"precio": 8.0
+},
+{
+"jugador": "Jalin Hyatt",
+"stat": "td",
+"linea": null,
+"p": 0.0667,
+"sin_vig": false,
+"casas": 8,
+"precio": 15.0
+},
+{
+"jugador": "Jameis Winston",
+"stat": "td",
+"linea": null,
+"p": 0.2703,
+"sin_vig": false,
+"casas": 6,
+"precio": 3.7
+},
+{
+"jugador": "Jerry Jeudy",
+"stat": "td",
+"linea": null,
+"p": 0.1569,
+"sin_vig": false,
+"casas": 8,
+"precio": 6.375
+},
+{
+"jugador": "KC Concepcion",
+"stat": "receiving_yards",
+"linea": 45.5,
+"p": 0.5012,
+"min": 45.5,
+"max": 48.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "KC Concepcion",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.4731,
+"min": 4.5,
+"max": 4.5,
+"casas": 7,
+"precio_mas": 1.976,
+"precio_menos": 1.791
+},
+{
+"jugador": "KC Concepcion",
+"stat": "td",
+"linea": null,
+"p": 0.2649,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.775
+},
+{
+"jugador": "Malachi Corley",
+"stat": "td",
+"linea": null,
+"p": 0.0607,
+"sin_vig": false,
+"casas": 8,
+"precio": 16.5
+},
+{
+"jugador": "Malachi Fields",
+"stat": "receiving_yards",
+"linea": 29.5,
+"p": 0.499,
+"min": 27.5,
+"max": 32.5,
+"casas": 9,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Malachi Fields",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.4365,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 2.2,
+"precio_menos": 1.635
+},
+{
+"jugador": "Malachi Fields",
+"stat": "td",
+"linea": null,
+"p": 0.2151,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.65
+},
+{
+"jugador": "Malik Nabers",
+"stat": "receiving_yards",
+"linea": 64.0,
+"p": 0.504,
+"min": 60.5,
+"max": 64.5,
+"casas": 8
+},
+{
+"jugador": "Malik Nabers",
+"stat": "receptions",
+"linea": 5.5,
+"p": 0.4545,
+"min": 5.5,
+"max": 5.5,
+"casas": 7,
+"precio_mas": 2.095,
+"precio_menos": 1.704
+},
+{
+"jugador": "Malik Nabers",
+"stat": "td",
+"linea": null,
+"p": 0.3287,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.9
+},
+{
+"jugador": "Patrick Ricard",
+"stat": "td",
+"linea": null,
+"p": 0.0377,
+"sin_vig": false,
+"casas": 8,
+"precio": 26.5
+},
+{
+"jugador": "Raheim Sanders",
+"stat": "rushing_yards",
+"linea": 45.5,
+"p": 0.5061,
+"min": 44.5,
+"max": 47.5,
+"casas": 7,
+"precio_mas": 1.84,
+"precio_menos": 1.909
+},
+{
+"jugador": "Raheim Sanders",
+"stat": "td",
+"linea": null,
+"p": 0.3953,
+"sin_vig": false,
+"casas": 8,
+"precio": 2.53
+},
+{
+"jugador": "Shedeur Sanders",
+"stat": "passing_yards",
+"linea": 220.5,
+"p": 0.4998,
+"min": 213.5,
+"max": 221.5,
+"casas": 8,
+"precio_mas": 1.873,
+"precio_menos": 1.877
+},
+{
+"jugador": "Shedeur Sanders",
+"stat": "rushing_yards",
+"linea": 29.5,
+"p": 0.509,
+"min": 28.5,
+"max": 31.5,
+"casas": 8,
+"precio_mas": 1.839,
+"precio_menos": 1.906
+},
+{
+"jugador": "Shedeur Sanders",
+"stat": "td",
+"linea": null,
+"p": 0.2041,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.9
+},
+{
+"jugador": "Theo Johnson",
+"stat": "td",
+"linea": null,
+"p": 0.0909,
+"sin_vig": false,
+"casas": 7,
+"precio": 11.0
+},
+{
+"jugador": "Thomas Fidone",
+"stat": "td",
+"linea": null,
+"p": 0.0871,
+"sin_vig": false,
+"casas": 8,
+"precio": 11.5
+},
+{
+"jugador": "Tylan Wallace",
+"stat": "td",
+"linea": null,
+"p": 0.1292,
+"sin_vig": false,
+"casas": 8,
+"precio": 7.75
+},
+{
+"jugador": "Tyrone Tracy Jr.",
+"stat": "receiving_yards",
+"linea": 7.5,
+"p": 0.5045,
+"min": 7.5,
+"max": 8.5,
+"casas": 7,
+"precio_mas": 1.859,
+"precio_menos": 1.901
+},
+{
+"jugador": "Tyrone Tracy Jr.",
+"stat": "receptions",
+"linea": 1.5,
+"p": 0.4161,
+"min": 1.5,
+"max": 1.5,
+"casas": 8,
+"precio_mas": 2.25,
+"precio_menos": 1.606
+},
+{
+"jugador": "Tyrone Tracy Jr.",
+"stat": "rushing_yards",
+"linea": 20.5,
+"p": 0.5049,
+"min": 19.5,
+"max": 21.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.87
+},
+{
+"jugador": "Tyrone Tracy Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.1982,
+"sin_vig": false,
+"casas": 8,
+"precio": 5.05
+},
+{
+"jugador": "Xavier Gipson",
+"stat": "receiving_yards",
+"linea": 4.5,
+"p": 0.4898,
+"min": 3.5,
+"max": 4.5,
+"casas": 4,
+"precio_mas": 1.909,
+"precio_menos": 1.87
+},
+{
+"jugador": "Xavier Gipson",
+"stat": "receptions",
+"linea": 0.5,
+"p": 0.5774,
+"min": 0.5,
+"max": 0.5,
+"casas": 4,
+"precio_mas": 1.639,
+"precio_menos": 2.2
+},
+{
+"jugador": "Xavier Gipson",
+"stat": "td",
+"linea": null,
+"p": 0.1194,
+"sin_vig": false,
+"casas": 8,
+"precio": 8.375
+},
+{
+"jugador": "Zaire Mitchell-Paden",
+"stat": "td",
+"linea": null,
+"p": 0.0345,
+"sin_vig": false,
+"casas": 7,
+"precio": 29.0
+}
+]
+}
