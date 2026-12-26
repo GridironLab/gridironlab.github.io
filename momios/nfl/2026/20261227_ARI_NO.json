@@ -1,0 +1,534 @@
+{
+"fuente": "The Odds API (región us; mediana de las casas)",
+"evento": "8fd00347b6d77ce384d83cba814430d7",
+"kickoff_utc": "2026-12-27T18:00:00Z",
+"fecha_et": "2026-12-27",
+"visita": "ARI",
+"local": "NO",
+"foto_utc": "2026-12-26T06:04:40Z",
+"casas": [
+"betmgm",
+"betonlineag",
+"betrivers",
+"bovada",
+"circasports",
+"draftkings",
+"fanatics",
+"fanduel",
+"williamhill_us"
+],
+"lineas": [
+{
+"jugador": "Alvin Kamara",
+"stat": "td",
+"linea": null,
+"p": 0.1404,
+"sin_vig": false,
+"casas": 8,
+"precio": 7.125
+},
+{
+"jugador": "Audric Estime",
+"stat": "rushing_yards",
+"linea": 30.5,
+"p": 0.5041,
+"min": 27.5,
+"max": 40.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.893
+},
+{
+"jugador": "Audric Estime",
+"stat": "td",
+"linea": null,
+"p": 0.3008,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.325
+},
+{
+"jugador": "Bam Knight",
+"stat": "td",
+"linea": null,
+"p": 0.1429,
+"sin_vig": false,
+"casas": 3,
+"precio": 7.0
+},
+{
+"jugador": "Bryce Lance",
+"stat": "td",
+"linea": null,
+"p": 0.0646,
+"sin_vig": false,
+"casas": 6,
+"precio": 15.5
+},
+{
+"jugador": "Carson Beck",
+"stat": "passing_yards",
+"linea": 213.5,
+"p": 0.5,
+"min": 206.5,
+"max": 242.5,
+"casas": 9,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Carson Beck",
+"stat": "rushing_yards",
+"linea": 4.5,
+"p": 0.5085,
+"min": 4.5,
+"max": 5.5,
+"casas": 7,
+"precio_mas": 1.855,
+"precio_menos": 1.917
+},
+{
+"jugador": "Carson Beck",
+"stat": "td",
+"linea": null,
+"p": 0.0943,
+"sin_vig": true,
+"casas": 9,
+"precio": 10.25
+},
+{
+"jugador": "Cedric Tillman",
+"stat": "td",
+"linea": null,
+"p": 0.0667,
+"sin_vig": false,
+"casas": 7,
+"precio": 15.0
+},
+{
+"jugador": "Chris Olave",
+"stat": "receiving_yards",
+"linea": 69.5,
+"p": 0.4996,
+"min": 66.5,
+"max": 79.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Chris Olave",
+"stat": "receptions",
+"linea": 5.5,
+"p": 0.4637,
+"min": 5.5,
+"max": 5.5,
+"casas": 7,
+"precio_mas": 2.08,
+"precio_menos": 1.717
+},
+{
+"jugador": "Chris Olave",
+"stat": "td",
+"linea": null,
+"p": 0.4118,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.3
+},
+{
+"jugador": "Devaughn Vele",
+"stat": "receiving_yards",
+"linea": 26.5,
+"p": 0.5028,
+"min": 24.5,
+"max": 26.5,
+"casas": 7,
+"precio_mas": 1.873,
+"precio_menos": 1.885
+},
+{
+"jugador": "Devaughn Vele",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.4789,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 1.99,
+"precio_menos": 1.772
+},
+{
+"jugador": "Devaughn Vele",
+"stat": "td",
+"linea": null,
+"p": 0.2439,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.1
+},
+{
+"jugador": "Elijah Higgins",
+"stat": "td",
+"linea": null,
+"p": 0.1081,
+"sin_vig": false,
+"casas": 7,
+"precio": 9.25
+},
+{
+"jugador": "Evan Hull",
+"stat": "td",
+"linea": null,
+"p": 0.0278,
+"sin_vig": false,
+"casas": 7,
+"precio": 36.0
+},
+{
+"jugador": "Harrison Wallace III",
+"stat": "receiving_yards",
+"linea": 54.0,
+"p": 0.4882,
+"min": 52.5,
+"max": 64.5,
+"casas": 8
+},
+{
+"jugador": "Harrison Wallace III",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.556,
+"min": 4.5,
+"max": 4.5,
+"casas": 7,
+"precio_mas": 1.725,
+"precio_menos": 2.065
+},
+{
+"jugador": "Harrison Wallace III",
+"stat": "td",
+"linea": null,
+"p": 0.2444,
+"sin_vig": true,
+"casas": 9,
+"precio": 3.95
+},
+{
+"jugador": "Hunter Long",
+"stat": "td",
+"linea": null,
+"p": 0.0435,
+"sin_vig": false,
+"casas": 8,
+"precio": 23.0
+},
+{
+"jugador": "Jeremiyah Love",
+"stat": "rushing_yards",
+"linea": 35.5,
+"p": 0.5,
+"min": 35.5,
+"max": 45.5,
+"casas": 3,
+"precio_mas": 1.885,
+"precio_menos": 1.885
+},
+{
+"jugador": "Jeremiyah Love",
+"stat": "td",
+"linea": null,
+"p": 0.3891,
+"sin_vig": false,
+"casas": 7,
+"precio": 2.57
+},
+{
+"jugador": "Jordyn Tyson",
+"stat": "receiving_yards",
+"linea": 37.5,
+"p": 0.4949,
+"min": 36.5,
+"max": 46.5,
+"casas": 8,
+"precio_mas": 1.895,
+"precio_menos": 1.856
+},
+{
+"jugador": "Jordyn Tyson",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.5106,
+"min": 3.5,
+"max": 3.5,
+"casas": 7,
+"precio_mas": 1.837,
+"precio_menos": 1.909
+},
+{
+"jugador": "Jordyn Tyson",
+"stat": "td",
+"linea": null,
+"p": 0.2778,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.6
+},
+{
+"jugador": "Juwan Johnson",
+"stat": "receiving_yards",
+"linea": 33.5,
+"p": 0.5017,
+"min": 33.5,
+"max": 43.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Juwan Johnson",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.4473,
+"min": 2.5,
+"max": 3.5,
+"casas": 8,
+"precio_mas": 2.11,
+"precio_menos": 1.678
+},
+{
+"jugador": "Juwan Johnson",
+"stat": "td",
+"linea": null,
+"p": 0.2843,
+"sin_vig": true,
+"casas": 9,
+"precio": 3.4
+},
+{
+"jugador": "Ke'Shawn Williams",
+"stat": "td",
+"linea": null,
+"p": 0.0345,
+"sin_vig": false,
+"casas": 8,
+"precio": 29.0
+},
+{
+"jugador": "Kedon Slovis",
+"stat": "td",
+"linea": null,
+"p": 0.1176,
+"sin_vig": false,
+"casas": 1,
+"precio": 8.5
+},
+{
+"jugador": "Noah Fant",
+"stat": "td",
+"linea": null,
+"p": 0.125,
+"sin_vig": false,
+"casas": 8,
+"precio": 8.0
+},
+{
+"jugador": "Oscar Delp",
+"stat": "td",
+"linea": null,
+"p": 0.0714,
+"sin_vig": false,
+"casas": 8,
+"precio": 14.0
+},
+{
+"jugador": "Phillip Dorsett II",
+"stat": "td",
+"linea": null,
+"p": 0.0323,
+"sin_vig": false,
+"casas": 1,
+"precio": 31.0
+},
+{
+"jugador": "Reggie Virgil",
+"stat": "receiving_yards",
+"linea": 31.0,
+"p": 0.4855,
+"min": 29.5,
+"max": 40.5,
+"casas": 8
+},
+{
+"jugador": "Reggie Virgil",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.4609,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 2.035,
+"precio_menos": 1.73
+},
+{
+"jugador": "Reggie Virgil",
+"stat": "td",
+"linea": null,
+"p": 0.1914,
+"sin_vig": false,
+"casas": 8,
+"precio": 5.225
+},
+{
+"jugador": "Simi Fehoko",
+"stat": "receiving_yards",
+"linea": 18.5,
+"p": 0.5028,
+"min": 17.5,
+"max": 18.5,
+"casas": 7,
+"precio_mas": 1.87,
+"precio_menos": 1.889
+},
+{
+"jugador": "Simi Fehoko",
+"stat": "receptions",
+"linea": 1.5,
+"p": 0.5822,
+"min": 1.5,
+"max": 1.5,
+"casas": 7,
+"precio_mas": 1.641,
+"precio_menos": 2.2
+},
+{
+"jugador": "Simi Fehoko",
+"stat": "td",
+"linea": null,
+"p": 0.1852,
+"sin_vig": false,
+"casas": 8,
+"precio": 5.4
+},
+{
+"jugador": "Spencer Rattler",
+"stat": "passing_yards",
+"linea": 242.0,
+"p": 0.479,
+"min": 236.5,
+"max": 269.5,
+"casas": 8
+},
+{
+"jugador": "Spencer Rattler",
+"stat": "rushing_yards",
+"linea": 18.5,
+"p": 0.498,
+"min": 16.5,
+"max": 20.5,
+"casas": 8,
+"precio_mas": 1.881,
+"precio_menos": 1.877
+},
+{
+"jugador": "Spencer Rattler",
+"stat": "td",
+"linea": null,
+"p": 0.2355,
+"sin_vig": true,
+"casas": 9,
+"precio": 3.95
+},
+{
+"jugador": "Travis Etienne Jr.",
+"stat": "receiving_yards",
+"linea": 12.5,
+"p": 0.5002,
+"min": 12.5,
+"max": 13.5,
+"casas": 7,
+"precio_mas": 1.873,
+"precio_menos": 1.873
+},
+{
+"jugador": "Travis Etienne Jr.",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.4407,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 2.135,
+"precio_menos": 1.685
+},
+{
+"jugador": "Travis Etienne Jr.",
+"stat": "rushing_yards",
+"linea": 50.5,
+"p": 0.4998,
+"min": 49.5,
+"max": 60.5,
+"casas": 9,
+"precio_mas": 1.881,
+"precio_menos": 1.881
+},
+{
+"jugador": "Travis Etienne Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.4783,
+"sin_vig": true,
+"casas": 9,
+"precio": 1.909
+},
+{
+"jugador": "Trey McBride",
+"stat": "receiving_yards",
+"linea": 62.5,
+"p": 0.499,
+"min": 60.5,
+"max": 72.5,
+"casas": 9,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Trey McBride",
+"stat": "receptions",
+"linea": 6.5,
+"p": 0.5071,
+"min": 6.5,
+"max": 6.5,
+"casas": 7,
+"precio_mas": 1.889,
+"precio_menos": 1.866
+},
+{
+"jugador": "Trey McBride",
+"stat": "td",
+"linea": null,
+"p": 0.396,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.38
+},
+{
+"jugador": "Tyler Allgeier",
+"stat": "td",
+"linea": null,
+"p": 0.3922,
+"sin_vig": false,
+"casas": 7,
+"precio": 2.55
+},
+{
+"jugador": "Zonovan Knight",
+"stat": "td",
+"linea": null,
+"p": 0.1667,
+"sin_vig": false,
+"casas": 5,
+"precio": 6.0
+}
+]
+}

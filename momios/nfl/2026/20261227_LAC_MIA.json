@@ -1,0 +1,459 @@
+{
+"fuente": "The Odds API (región us; mediana de las casas)",
+"evento": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+"kickoff_utc": "2026-12-27T18:00:00Z",
+"fecha_et": "2026-12-27",
+"visita": "LAC",
+"local": "MIA",
+"foto_utc": "2026-12-26T06:04:40Z",
+"casas": [
+"betmgm",
+"betonlineag",
+"betrivers",
+"bovada",
+"circasports",
+"draftkings",
+"fanatics",
+"fanduel",
+"williamhill_us"
+],
+"lineas": [
+{
+"jugador": "Caleb Douglas",
+"stat": "receiving_yards",
+"linea": 45.5,
+"p": 0.4979,
+"min": 41.5,
+"max": 55.5,
+"casas": 8,
+"precio_mas": 1.885,
+"precio_menos": 1.877
+},
+{
+"jugador": "Caleb Douglas",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.4695,
+"min": 3.5,
+"max": 3.5,
+"casas": 7,
+"precio_mas": 2.0,
+"precio_menos": 1.763
+},
+{
+"jugador": "Caleb Douglas",
+"stat": "td",
+"linea": null,
+"p": 0.2645,
+"sin_vig": true,
+"casas": 9,
+"precio": 3.15
+},
+{
+"jugador": "Carlos Washington Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.0833,
+"sin_vig": false,
+"casas": 1,
+"precio": 12.0
+},
+{
+"jugador": "Charlie Kolar",
+"stat": "td",
+"linea": null,
+"p": 0.1514,
+"sin_vig": false,
+"casas": 8,
+"precio": 6.625
+},
+{
+"jugador": "Chris Bell",
+"stat": "receiving_yards",
+"linea": 29.5,
+"p": 0.504,
+"min": 28.5,
+"max": 30.5,
+"casas": 9,
+"precio_mas": 1.847,
+"precio_menos": 1.893
+},
+{
+"jugador": "Chris Bell",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.5397,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 1.769,
+"precio_menos": 2.005
+},
+{
+"jugador": "Chris Bell",
+"stat": "td",
+"linea": null,
+"p": 0.2105,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.75
+},
+{
+"jugador": "DJ Herman",
+"stat": "td",
+"linea": null,
+"p": 0.0286,
+"sin_vig": false,
+"casas": 6,
+"precio": 35.0
+},
+{
+"jugador": "David Njoku",
+"stat": "td",
+"linea": null,
+"p": 0.2516,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.975
+},
+{
+"jugador": "Derius Davis",
+"stat": "td",
+"linea": null,
+"p": 0.1333,
+"sin_vig": false,
+"casas": 8,
+"precio": 7.5
+},
+{
+"jugador": "Greg Desrosiers Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.0557,
+"sin_vig": false,
+"casas": 4,
+"precio": 18.0
+},
+{
+"jugador": "Greg Dulcich",
+"stat": "receiving_yards",
+"linea": 28.5,
+"p": 0.499,
+"min": 28.5,
+"max": 29.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.866
+},
+{
+"jugador": "Greg Dulcich",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.562,
+"min": 2.5,
+"max": 2.5,
+"casas": 7,
+"precio_mas": 1.702,
+"precio_menos": 2.095
+},
+{
+"jugador": "Greg Dulcich",
+"stat": "td",
+"linea": null,
+"p": 0.2222,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.5
+},
+{
+"jugador": "Jalen Reagor",
+"stat": "td",
+"linea": null,
+"p": 0.0435,
+"sin_vig": false,
+"casas": 6,
+"precio": 23.0
+},
+{
+"jugador": "Jalen Tolbert",
+"stat": "td",
+"linea": null,
+"p": 0.0667,
+"sin_vig": false,
+"casas": 8,
+"precio": 15.0
+},
+{
+"jugador": "Jaylen Wright",
+"stat": "td",
+"linea": null,
+"p": 0.1695,
+"sin_vig": false,
+"casas": 7,
+"precio": 5.9
+},
+{
+"jugador": "Justin Herbert",
+"stat": "passing_yards",
+"linea": 222.5,
+"p": 0.5005,
+"min": 220.5,
+"max": 253.5,
+"casas": 9,
+"precio_mas": 1.87,
+"precio_menos": 1.873
+},
+{
+"jugador": "Justin Herbert",
+"stat": "rushing_yards",
+"linea": 26.5,
+"p": 0.5014,
+"min": 24.5,
+"max": 35.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.901
+},
+{
+"jugador": "Justin Herbert",
+"stat": "td",
+"linea": null,
+"p": 0.2078,
+"sin_vig": true,
+"casas": 9,
+"precio": 4.65
+},
+{
+"jugador": "Justin Joly",
+"stat": "td",
+"linea": null,
+"p": 0.0244,
+"sin_vig": false,
+"casas": 7,
+"precio": 41.0
+},
+{
+"jugador": "Kaytron Allen",
+"stat": "td",
+"linea": null,
+"p": 0.1695,
+"sin_vig": false,
+"casas": 7,
+"precio": 5.9
+},
+{
+"jugador": "KeAndre Lambert-Smith",
+"stat": "td",
+"linea": null,
+"p": 0.0801,
+"sin_vig": false,
+"casas": 8,
+"precio": 12.5
+},
+{
+"jugador": "Keaton Mitchell",
+"stat": "td",
+"linea": null,
+"p": 0.0909,
+"sin_vig": false,
+"casas": 8,
+"precio": 11.0
+},
+{
+"jugador": "Kevin Coleman Jr.",
+"stat": "receiving_yards",
+"linea": 13.5,
+"p": 0.493,
+"min": 13.5,
+"max": 14.5,
+"casas": 6,
+"precio_mas": 1.909,
+"precio_menos": 1.847
+},
+{
+"jugador": "Kevin Coleman Jr.",
+"stat": "receptions",
+"linea": 1.5,
+"p": 0.4683,
+"min": 1.5,
+"max": 1.5,
+"casas": 6,
+"precio_mas": 2.015,
+"precio_menos": 1.752
+},
+{
+"jugador": "Kevin Coleman Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.1538,
+"sin_vig": false,
+"casas": 8,
+"precio": 6.5
+},
+{
+"jugador": "Kimani Vidal",
+"stat": "td",
+"linea": null,
+"p": 0.1818,
+"sin_vig": false,
+"casas": 7,
+"precio": 5.5
+},
+{
+"jugador": "Ladd McConkey",
+"stat": "receiving_yards",
+"linea": 63.0,
+"p": 0.4883,
+"min": 59.5,
+"max": 74.5,
+"casas": 8
+},
+{
+"jugador": "Ladd McConkey",
+"stat": "receptions",
+"linea": 5.5,
+"p": 0.4284,
+"min": 4.5,
+"max": 5.5,
+"casas": 8,
+"precio_mas": 2.175,
+"precio_menos": 1.648
+},
+{
+"jugador": "Ladd McConkey",
+"stat": "td",
+"linea": null,
+"p": 0.3655,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.5
+},
+{
+"jugador": "Malik Willis",
+"stat": "passing_yards",
+"linea": 192.5,
+"p": 0.4995,
+"min": 188.5,
+"max": 223.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.873
+},
+{
+"jugador": "Malik Willis",
+"stat": "rushing_yards",
+"linea": 26.5,
+"p": 0.5002,
+"min": 25.5,
+"max": 36.5,
+"casas": 9,
+"precio_mas": 1.877,
+"precio_menos": 1.881
+},
+{
+"jugador": "Malik Willis",
+"stat": "td",
+"linea": null,
+"p": 0.1992,
+"sin_vig": true,
+"casas": 9,
+"precio": 4.4
+},
+{
+"jugador": "Ollie Gordon II",
+"stat": "td",
+"linea": null,
+"p": 0.4651,
+"sin_vig": false,
+"casas": 8,
+"precio": 2.15
+},
+{
+"jugador": "Omarion Hampton",
+"stat": "receiving_yards",
+"linea": 10.5,
+"p": 0.488,
+"min": 8.5,
+"max": 10.5,
+"casas": 5,
+"precio_mas": 1.926,
+"precio_menos": 1.833
+},
+{
+"jugador": "Omarion Hampton",
+"stat": "receptions",
+"linea": 2.5,
+"p": 0.409,
+"min": 1.5,
+"max": 2.5,
+"casas": 5,
+"precio_mas": 2.3,
+"precio_menos": 1.59
+},
+{
+"jugador": "Omarion Hampton",
+"stat": "rushing_yards",
+"linea": 70.5,
+"p": 0.5003,
+"min": 69.5,
+"max": 90.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.893
+},
+{
+"jugador": "Omarion Hampton",
+"stat": "td",
+"linea": null,
+"p": 0.5108,
+"sin_vig": true,
+"casas": 9,
+"precio": 1.769
+},
+{
+"jugador": "Oronde Gadsden II",
+"stat": "td",
+"linea": null,
+"p": 0.125,
+"sin_vig": false,
+"casas": 8,
+"precio": 8.0
+},
+{
+"jugador": "Quentin Johnston",
+"stat": "td",
+"linea": null,
+"p": 0.2941,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.4
+},
+{
+"jugador": "Scott Matlock",
+"stat": "td",
+"linea": null,
+"p": 0.0294,
+"sin_vig": false,
+"casas": 7,
+"precio": 34.0
+},
+{
+"jugador": "Tre Harris",
+"stat": "td",
+"linea": null,
+"p": 0.3002,
+"sin_vig": false,
+"casas": 2,
+"precio": 3.35
+},
+{
+"jugador": "Will Kacmarek",
+"stat": "td",
+"linea": null,
+"p": 0.0833,
+"sin_vig": false,
+"casas": 8,
+"precio": 12.0
+}
+]
+}
