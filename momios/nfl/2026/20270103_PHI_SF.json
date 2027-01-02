@@ -1,0 +1,441 @@
+{
+"fuente": "The Odds API (región us; mediana de las casas)",
+"evento": "e7820b1226edbb1ef1fddce6b20f963d",
+"kickoff_utc": "2027-01-03T21:26:00Z",
+"fecha_et": "2027-01-03",
+"visita": "PHI",
+"local": "SF",
+"foto_utc": "2027-01-02T18:29:53Z",
+"casas": [
+"betmgm",
+"betonlineag",
+"betrivers",
+"bovada",
+"circasports",
+"draftkings",
+"fanatics",
+"fanduel",
+"williamhill_us"
+],
+"lineas": [
+{
+"jugador": "AJ Dillon",
+"stat": "rushing_yards",
+"linea": 18.5,
+"p": 0.5076,
+"min": 18.5,
+"max": 20.5,
+"casas": 6,
+"precio_mas": 1.847,
+"precio_menos": 1.909
+},
+{
+"jugador": "AJ Dillon",
+"stat": "td",
+"linea": null,
+"p": 0.202,
+"sin_vig": false,
+"casas": 8,
+"precio": 4.95
+},
+{
+"jugador": "Brandin Cooks",
+"stat": "td",
+"linea": null,
+"p": 0.0952,
+"sin_vig": false,
+"casas": 8,
+"precio": 10.5
+},
+{
+"jugador": "Brayden Willis",
+"stat": "td",
+"linea": null,
+"p": 0.0261,
+"sin_vig": false,
+"casas": 6,
+"precio": 38.5
+},
+{
+"jugador": "Britain Covey",
+"stat": "td",
+"linea": null,
+"p": 0.0345,
+"sin_vig": false,
+"casas": 7,
+"precio": 29.0
+},
+{
+"jugador": "Brock Purdy",
+"stat": "passing_yards",
+"linea": 245.5,
+"p": 0.4868,
+"min": 234.5,
+"max": 273.5,
+"casas": 9,
+"precio_mas": 1.923,
+"precio_menos": 1.824
+},
+{
+"jugador": "Brock Purdy",
+"stat": "rushing_yards",
+"linea": 13.5,
+"p": 0.5022,
+"min": 13.5,
+"max": 15.5,
+"casas": 9,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Brock Purdy",
+"stat": "td",
+"linea": null,
+"p": 0.1753,
+"sin_vig": true,
+"casas": 9,
+"precio": 5.75
+},
+{
+"jugador": "Dallas Goedert",
+"stat": "receiving_yards",
+"linea": 30.5,
+"p": 0.5069,
+"min": 29.5,
+"max": 40.5,
+"casas": 8,
+"precio_mas": 1.873,
+"precio_menos": 1.889
+},
+{
+"jugador": "Dallas Goedert",
+"stat": "receptions",
+"linea": 3.5,
+"p": 0.5044,
+"min": 3.5,
+"max": 3.5,
+"casas": 7,
+"precio_mas": 1.867,
+"precio_menos": 1.867
+},
+{
+"jugador": "Dallas Goedert",
+"stat": "td",
+"linea": null,
+"p": 0.1538,
+"sin_vig": false,
+"casas": 8,
+"precio": 6.5
+},
+{
+"jugador": "Darius Cooper",
+"stat": "td",
+"linea": null,
+"p": 0.1144,
+"sin_vig": false,
+"casas": 8,
+"precio": 8.75
+},
+{
+"jugador": "Demarcus Robinson",
+"stat": "td",
+"linea": null,
+"p": 0.2857,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.5
+},
+{
+"jugador": "Eli Stowers",
+"stat": "td",
+"linea": null,
+"p": 0.0714,
+"sin_vig": false,
+"casas": 8,
+"precio": 14.0
+},
+{
+"jugador": "Elijah Moore",
+"stat": "td",
+"linea": null,
+"p": 0.1111,
+"sin_vig": false,
+"casas": 8,
+"precio": 9.0
+},
+{
+"jugador": "Emmanuel Henderson Jr.",
+"stat": "td",
+"linea": null,
+"p": 0.0278,
+"sin_vig": false,
+"casas": 5,
+"precio": 36.0
+},
+{
+"jugador": "Erik Ezukanma",
+"stat": "td",
+"linea": null,
+"p": 0.05,
+"sin_vig": false,
+"casas": 1,
+"precio": 20.0
+},
+{
+"jugador": "George Kittle",
+"stat": "receiving_yards",
+"linea": 62.5,
+"p": 0.5027,
+"min": 60.5,
+"max": 72.5,
+"casas": 9,
+"precio_mas": 1.885,
+"precio_menos": 1.901
+},
+{
+"jugador": "George Kittle",
+"stat": "receptions",
+"linea": 5.5,
+"p": 0.4445,
+"min": 4.5,
+"max": 5.5,
+"casas": 8,
+"precio_mas": 2.17,
+"precio_menos": 1.658
+},
+{
+"jugador": "George Kittle",
+"stat": "td",
+"linea": null,
+"p": 0.438,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.2
+},
+{
+"jugador": "Grant Calcaterra",
+"stat": "td",
+"linea": null,
+"p": 0.0244,
+"sin_vig": false,
+"casas": 6,
+"precio": 41.0
+},
+{
+"jugador": "Jacob Cowing",
+"stat": "td",
+"linea": null,
+"p": 0.0548,
+"sin_vig": false,
+"casas": 8,
+"precio": 18.25
+},
+{
+"jugador": "James Jordan",
+"stat": "rushing_yards",
+"linea": 26.0,
+"p": 0.4678,
+"min": 25.5,
+"max": 35.5,
+"casas": 6
+},
+{
+"jugador": "James Jordan",
+"stat": "td",
+"linea": null,
+"p": 0.2632,
+"sin_vig": false,
+"casas": 8,
+"precio": 3.8
+},
+{
+"jugador": "Johnny Mundt",
+"stat": "td",
+"linea": null,
+"p": 0.0231,
+"sin_vig": false,
+"casas": 6,
+"precio": 43.5
+},
+{
+"jugador": "Jordan Watkins",
+"stat": "td",
+"linea": null,
+"p": 0.1429,
+"sin_vig": false,
+"casas": 8,
+"precio": 7.0
+},
+{
+"jugador": "Kaelon Black",
+"stat": "rushing_yards",
+"linea": 73.5,
+"p": 0.512,
+"min": 72.5,
+"max": 92.5,
+"casas": 8,
+"precio_mas": 1.837,
+"precio_menos": 1.897
+},
+{
+"jugador": "Kaelon Black",
+"stat": "td",
+"linea": null,
+"p": 0.6211,
+"sin_vig": true,
+"casas": 9,
+"precio": 1.541
+},
+{
+"jugador": "Keenan Allen",
+"stat": "receiving_yards",
+"linea": 50.5,
+"p": 0.5019,
+"min": 50.5,
+"max": 60.5,
+"casas": 8,
+"precio_mas": 1.873,
+"precio_menos": 1.889
+},
+{
+"jugador": "Keenan Allen",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.563,
+"min": 4.5,
+"max": 4.5,
+"casas": 7,
+"precio_mas": 1.673,
+"precio_menos": 2.14
+},
+{
+"jugador": "Keenan Allen",
+"stat": "td",
+"linea": null,
+"p": 0.3287,
+"sin_vig": true,
+"casas": 9,
+"precio": 2.95
+},
+{
+"jugador": "Kyle Juszczyk",
+"stat": "td",
+"linea": null,
+"p": 0.1404,
+"sin_vig": false,
+"casas": 8,
+"precio": 7.125
+},
+{
+"jugador": "Luke Farrell",
+"stat": "td",
+"linea": null,
+"p": 0.0625,
+"sin_vig": false,
+"casas": 7,
+"precio": 16.0
+},
+{
+"jugador": "Makai Lemon",
+"stat": "receiving_yards",
+"linea": 35.5,
+"p": 0.5071,
+"min": 34.5,
+"max": 45.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.889
+},
+{
+"jugador": "Makai Lemon",
+"stat": "receptions",
+"linea": 4.5,
+"p": 0.4567,
+"min": 3.5,
+"max": 4.5,
+"casas": 7,
+"precio_mas": 2.05,
+"precio_menos": 1.741
+},
+{
+"jugador": "Makai Lemon",
+"stat": "td",
+"linea": null,
+"p": 0.1633,
+"sin_vig": false,
+"casas": 8,
+"precio": 6.125
+},
+{
+"jugador": "Tank Bigsby",
+"stat": "rushing_yards",
+"linea": 35.5,
+"p": 0.5019,
+"min": 32.5,
+"max": 45.5,
+"casas": 8,
+"precio_mas": 1.877,
+"precio_menos": 1.901
+},
+{
+"jugador": "Tank Bigsby",
+"stat": "td",
+"linea": null,
+"p": 0.2355,
+"sin_vig": true,
+"casas": 9,
+"precio": 4.1
+},
+{
+"jugador": "Tanner McKee",
+"stat": "passing_yards",
+"linea": 144.5,
+"p": 0.4884,
+"min": 142.5,
+"max": 158.5,
+"casas": 7,
+"precio_mas": 1.877,
+"precio_menos": 1.877
+},
+{
+"jugador": "Tanner McKee",
+"stat": "td",
+"linea": null,
+"p": 0.0569,
+"sin_vig": true,
+"casas": 9,
+"precio": 18.5
+},
+{
+"jugador": "Zach Ertz",
+"stat": "receiving_yards",
+"linea": 7.5,
+"p": 0.4916,
+"min": 7.5,
+"max": 7.5,
+"casas": 5,
+"precio_mas": 1.909,
+"precio_menos": 1.84
+},
+{
+"jugador": "Zach Ertz",
+"stat": "receptions",
+"linea": 1.5,
+"p": 0.4749,
+"min": 1.5,
+"max": 1.5,
+"casas": 4,
+"precio_mas": 1.995,
+"precio_menos": 1.778
+},
+{
+"jugador": "Zach Ertz",
+"stat": "td",
+"linea": null,
+"p": 0.0556,
+"sin_vig": false,
+"casas": 8,
+"precio": 18.0
+}
+]
+}
